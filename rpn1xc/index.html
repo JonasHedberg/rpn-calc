@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RPN 1xC: The 12C, 15C & 16C Classic RPN Calculators for iPhone, iPad and Mac</title>
+<meta name="description" content="Three legendary RPN calculators, faithful key for key: the 12C for finance, the 15C for science and the 16C for programmers. With paper tape, program listings and a complete User's Guide. No ads, no tracking.">
+<meta name="author" content="Jonas Hedberg">
+<meta name="apple-itunes-app" content="app-id=6843621122">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#09090a">
+<link rel="canonical" href="https://jonashedberg.github.io/rpn1xc/">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/img/icons/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RPN 1xC">
+<meta property="og:title" content="RPN 1xC: The 12C, 15C & 16C Classic RPN Calculators for iPhone, iPad and Mac">
+<meta property="og:description" content="Three legendary RPN calculators, faithful key for key: the 12C for finance, the 15C for science and the 16C for programmers. With paper tape, program listings and a complete User's Guide. No ads, no tracking.">
+<meta property="og:url" content="https://jonashedberg.github.io/rpn1xc/">
+<meta property="og:image" content="https://jonashedberg.github.io/rpn1xc/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RPN 1xC: three classic RPN calculators in one app">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/family.css">
+<script>document.documentElement.classList.remove("no-js")</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "RPN 1xC", "applicationCategory": "UtilitiesApplication", "operatingSystem": "iOS 26, iPadOS 26, macOS 26", "description": "Three legendary RPN calculators, faithful key for key: the 12C for finance, the 15C for science and the 16C for programmers. With paper tape, program listings and a complete User's Guide. No ads, no tracking.", "url": "https://jonashedberg.github.io/rpn1xc/", "installUrl": "https://apps.apple.com/app/rpn-1xc/id6843621122", "downloadUrl": "https://apps.apple.com/app/rpn-1xc/id6843621122", "image": "https://jonashedberg.github.io/rpn1xc/assets/img/og-image.jpg", "author": {"@type": "Person", "name": "Jonas Hedberg"}, "copyrightHolder": {"@type": "Person", "name": "Jonas Hedberg"}, "copyrightYear": 2026, "inLanguage": "en"}</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2.5"/><path d="M11 18h2"/></symbol><symbol id="i-tablet" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2.5"/><path d="M11 18h2"/></symbol><symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol><symbol id="i-eye-off" viewBox="0 0 24 24"><path d="M3 3l18 18M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.1A10 10 0 0 1 12 5c5 0 9 4.5 10 7-.4 1-1.2 2.3-2.4 3.6M6.6 6.6C4.4 8 2.8 10 2 12c1 2.5 5 7 10 7 1.7 0 3.3-.5 4.6-1.3"/></symbol><symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M2 2l20 20M8.5 16.5a5 5 0 0 1 7 0M2 8.8a15 15 0 0 1 4.2-2.7M10.7 5.1A15 15 0 0 1 22 8.8M5 12.9a10 10 0 0 1 5.2-2.8M19 12.9a10 10 0 0 0-2-1.6M12 20h.01"/></symbol><symbol id="i-keycap" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><rect x="7" y="7" width="10" height="8" rx="1.5"/></symbol><symbol id="i-memory" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 2h14v20l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="M9 7h6M9 11h6M9 15h4"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol><symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 12 10 5 10-5M2 17l10 5 10-5"/></symbol><symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol><symbol id="i-flip" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol><symbol id="i-keyboard" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 13h.01M18 13h.01M10 13h4M7 16h10"/></symbol><symbol id="i-accessibility" viewBox="0 0 24 24"><circle cx="12" cy="4.5" r="1.8"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5l-3 6M12 15l3 6"/></symbol><symbol id="i-hand" viewBox="0 0 24 24"><path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V12M11 11.5v-2a1.5 1.5 0 0 1 3 0V12M14 11a1.5 1.5 0 0 1 3 0v1.5M17 12a1.5 1.5 0 0 1 3 0V16a6 6 0 0 1-6 6h-1.5a6 6 0 0 1-4.6-2.2L5 16.5a1.6 1.6 0 0 1 2.4-2.1L8 15"/></symbol><symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><rect x="7" y="5" width="10" height="4" rx="1"/><path d="M8 13h.01M12 13h.01M16 13h.01M8 17h.01M12 17h.01M16 17h.01"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></symbol><symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/></symbol><symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M7 21h10M5 7h14M2 14l3-7 3 7a3 3 0 0 1-6 0zM16 14l3-7 3 7a3 3 0 0 1-6 0z"/></symbol><symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol></svg>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="fam"><nav class="fam-in" aria-label="All calculators"><a href="../">‹ All <span class="fam-home-long">RPN </span>calculators</a><div class="fam-apps"><a href="../rpn1xc/" aria-current="true"><span class="fam-pre">RPN </span>1xC</a><div class="fam-watch"><span>Apple Watch</span><a href="../RPN112C/"><span class="fam-pre">RPN </span>112C</a><a href="../RPN116C/"><span class="fam-pre">RPN </span>116C</a></div></div></nav></div>
+<header class="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="brand" href="index.html" aria-label="RPN 1xC home">
+      <img src="assets/img/icons/icon-64.png" alt="" width="32" height="32"> RPN 1xC
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html" aria-current="page">Overview</a></li><li><a href="index.html#calculators">Calculators</a></li><li><a href="index.html#platforms">iPhone, iPad & Mac</a></li><li><a href="help.html">Help</a></li><li><a href="support.html">Support</a></li><li><a href="privacy.html">Privacy</a></li>
+    </ul>
+    <div class="nav-cta"><a class="btn btn-store btn-small" href="https://apps.apple.com/app/rpn-1xc/id6843621122" rel="noopener" data-appstore><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><small>Download on the</small><b>App Store</b></span></a></div>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <div class="hero-models" aria-label="Calculators included">
+        <span class="model-pill gold">12C</span><span class="model-pill">15C</span><span class="model-pill">16C</span>
+      </div>
+      <h1>Three legends.<br><span class="grad">Key for key.</span></h1>
+      <p class="lead">RPN 1xC brings back the HP&nbsp;12C financial, HP&nbsp;15C scientific and HP&nbsp;16C programmer's calculators, rebuilt from the ground up for iPhone, iPad and Mac. The keystrokes you know and the programs you wrote years ago run here unchanged.</p>
+      <div class="hero-actions">
+        <a class="btn btn-store" href="https://apps.apple.com/app/rpn-1xc/id6843621122" rel="noopener" data-appstore><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+        <a class="btn btn-ghost" href="#features">See what's inside <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+      </div>
+      <ul class="hero-meta">
+        <li><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> iPhone</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-tablet"/></svg> iPad</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg> Mac</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg> No data collected</li>
+      </ul>
+    </div>
+    <div class="hero-visual">
+      <div class="demo" id="demo" data-model="12c">
+        <div class="demo-face">
+          <div class="demo-top">
+            <div class="lcd-bezel">
+              <div class="lcd" role="img" aria-label="Calculator display">
+                <span class="visually-hidden lcd-text" aria-live="off"></span>
+                <div class="annun" aria-hidden="true"><span data-a="f">f</span><span data-a="g">g</span></div>
+              </div>
+            </div>
+            <div class="demo-badge" role="group" aria-label="Choose a demonstration">
+              <button type="button" class="gold" data-model="12c" aria-pressed="true">12C</button>
+              <button type="button" data-model="15c" aria-pressed="false">15C</button>
+              <button type="button" data-model="16c" aria-pressed="false">16C</button>
+            </div>
+          </div>
+        </div>
+        <div class="demo-body">
+          <div class="demo-keys" aria-hidden="true"></div>
+          <div class="demo-caption"><p>A real keystroke sequence, played back.</p><span class="step"></span></div>
+        </div>
+      </div>
+      <p class="demo-note">Real keystrokes and the display they produce. Tap 12C, 15C or 16C to choose a demonstration.</p>
+    </div>
+  </div>
+</section>
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="stats reveal">
+      <div class="stat"><b>3</b><span>calculators in one app</span></div>
+      <div class="stat"><b>750</b><span>program lines across all three</span></div>
+      <div class="stat"><b>1–64</b><span>bit word sizes on the 16C</span></div>
+      <div class="stat"><b>128×79</b><span>mm, shown at actual size</span></div>
+      <div class="stat"><b>0</b><span>bytes of your data collected</span></div>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="calculators">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-calc"/></svg> The Calculators</span>
+      <h2>Finance. Science. Code.</h2>
+      <p>Based on three of the most respected pocket calculators ever made, from Hewlett-Packard's Voyager series of 1981–82. Each one keeps its own continuous memory, so switching never loses a number, a register or a program.</p>
+    </div>
+    <div class="calcs">
+      <article class="calc-card reveal">
+        <figure><img src="assets/img/shots/iphone-12C-mortgage-sm.jpg" alt="The 12C showing a monthly mortgage payment of −1,580.17" width="800" height="368" loading="lazy"></figure>
+        <div class="body">
+          <div class="head"><span class="kind">Financial</span><span class="model-pill gold">12C</span></div>
+          <h3>Based on the HP 12C</h3>
+          <p>The standard of finance since 1981, for banking, real estate and business.</p>
+          <ul class="ticks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Time value of money: loans, mortgages and savings</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Amortization schedules and simple interest</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Cash flows with NPV and IRR</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Bond price and yield to maturity</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Depreciation: SL, SOYD and DB</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Date arithmetic, statistics, percentages</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Programs of up to 99 lines</li>
+          </ul>
+          <div class="foot"><span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 39-chapter guide</span></div>
+        </div>
+      </article>
+      <article class="calc-card reveal">
+        <figure><img src="assets/img/shots/iphone-15C-solve-sm.jpg" alt="The 15C showing the result of SOLVE: 1.414213562" width="800" height="368" loading="lazy"></figure>
+        <div class="body">
+          <div class="head"><span class="kind">Scientific</span><span class="model-pill">15C</span></div>
+          <h3>Based on the HP 15C</h3>
+          <p>A legendary scientific calculator for engineering, science and mathematics.</p>
+          <ul class="ticks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> SOLVE finds the roots of your equations</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Numerical integration with ∫<sub>x</sub><sup>y</sup></li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Complex numbers throughout</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Matrices: linear systems, inverses, determinants</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Trigonometric and hyperbolic functions</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Gamma, probability and linear regression</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Programs of up to 448 lines, flags, loops, indirection</li>
+          </ul>
+          <div class="foot"><span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 44-chapter guide</span></div>
+        </div>
+      </article>
+      <article class="calc-card reveal">
+        <figure><img src="assets/img/shots/iphone-16C-hex-sm.jpg" alt="The 16C showing the hexadecimal number FF33" width="800" height="368" loading="lazy"></figure>
+        <div class="body">
+          <div class="head"><span class="kind">Computer Scientist</span><span class="model-pill">16C</span></div>
+          <h3>Based on the HP 16C</h3>
+          <p>The programmer's calculator, a sought-after classic among engineers.</p>
+          <ul class="ticks">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Hexadecimal, decimal, octal and binary</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Word sizes from 1 to 64 bits</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> 1's and 2's complement and unsigned</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Shifts, rotates, masks and single bits</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> AND, OR, XOR, NOT and bit counting</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Double precision and floating point</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Programs of up to 203 lines</li>
+          </ul>
+          <div class="foot"><span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> 28-chapter guide</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> True to the Originals</span>
+      <h2>It feels like the real thing.<br>Because it behaves like it.</h2>
+      <p>Every detail of how the calculators work was written from scratch to match the originals, down to how long a key is held.</p>
+    </div>
+    <div class="features">
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-keycap"/></svg></div>
+        <h3>Key for key</h3>
+        <p>Every key, every gold f and blue g function, in its original place. Procedures from the handbooks work exactly as written.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-hand"/></svg></div>
+        <h3>Keys act on release</h3>
+        <p>MEM, SHOW, PREFIX and STATUS show their information for as long as you hold the key. Hold a key on the 15C or 16C and it shows <code>null</code>.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-memory"/></svg></div>
+        <h3>Continuous Memory</h3>
+        <p>The C stands for Continuous. Stack, registers, programs, flags and modes are saved automatically for each calculator.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></div>
+        <h3>Real programming</h3>
+        <p>Write, edit and single-step programs with labels, subroutines, tests and loops. Programs run with a blinking <code>running</code> and stop at any key.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></div>
+        <h3>Ten-digit display</h3>
+        <p>A seven-segment display with FIX, SCI and ENG formats, decimal point or comma, and every annunciator in its place.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg></div>
+        <h3>ON combinations</h3>
+        <p>Hold ON to switch between point and comma, run the display test or clear the memory, as on the originals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="more">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> More Than the Originals</span>
+      <h2>Everything the originals did.<br>And what they never could.</h2>
+    </div>
+    <div class="split reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-receipt"/></svg> Paper Tape</span>
+        <h3>Every calculation, on paper.</h3>
+        <p>Like the printers HP made for its calculators, every operation is printed on a paper tape with the number you keyed in, the keys you pressed and the result. Pull it out, check your work, then copy or share it.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Up to 1,000 lines per calculator, kept with its memory</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Copy, share or clear with one tap</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Programs started from the keyboard print their final result</li>
+        </ul>
+      </div>
+      <div class="frame"><img src="assets/img/shots/iphone-12C-paper-tape.jpg" alt="The paper tape of the 12C listing NPV, IRR and a mortgage calculation" width="1600" height="736" loading="lazy"></div>
+    </div>
+    <div class="split reverse reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg> Stack and Registers</span>
+        <h3>See everything at a glance.</h3>
+        <p>Tap the display with two fingers, or press ⌘I on the Mac, to see the whole stack, Last X, every storage register, the display and angle modes, memory allocation and all the flags. Select and copy any value.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Statistics registers labelled with their meaning</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Status: display format, angle, complex, USER and more</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Flags shown and explained</li>
+        </ul>
+      </div>
+      <div class="frame"><img src="assets/img/shots/iphone-15C-stack-registers.jpg" alt="The 15C's stack, registers, status and flags in three columns" width="1600" height="736" loading="lazy"></div>
+    </div>
+    <div class="split reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-printer"/></svg> Program Listings</span>
+        <h3>Print, share and paste programs.</h3>
+        <p>Print a program on a strip of paper with its keystrokes and keycodes. Copy it as text, send it with Messages or AirDrop, or paste in a program written elsewhere. Every pasted line is checked against the calculator's own keyboard.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> The notation of the handbooks: <code>001&nbsp;&nbsp;f LBL A</code></li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Line numbers, keycodes and <code>//</code> comments are understood</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Clear messages when a line does not fit</li>
+        </ul>
+      </div>
+      <div class="frame"><img src="assets/img/shots/iphone-15C-program-listing.jpg" alt="A 15C program printed on a paper strip with keystrokes and keycodes" width="1600" height="736" loading="lazy"></div>
+    </div>
+    <div class="split reverse reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-flip"/></svg> The Back Label</span>
+        <h3>Turn it over.</h3>
+        <p>Swipe left, or press ⌘B on the Mac, to turn the calculator over and read the reference label on its back, redrawn for this app. Pinch to magnify it.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Quick reference for every calculator</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Magnify and pan on iPhone and iPad</li>
+        </ul>
+      </div>
+      <div class="frame"><img src="assets/img/shots/iphone-15C-back.jpg" alt="The back of the 15C with its reference label" width="1600" height="736" loading="lazy"></div>
+    </div>
+    <div class="split reveal">
+      <div>
+        <span class="chip"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg> User's Guide</span>
+        <h3>A complete book for each calculator.</h3>
+        <p>More than 110 chapters, written from scratch for this app. Every function is explained with worked examples that show the keys to press and the display you should see. Searchable, with an index and links between topics.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> From RPN basics to SOLVE, matrices and bit masks</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Function reference, error messages and specifications</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Follows your preferred text size</li>
+        </ul>
+      </div>
+      <div class="frame ipad"><img src="assets/img/shots/ipad-guide-15C-solve.jpg" alt="The User's Guide on iPad, open at Using SOLVE" width="1600" height="1200" loading="lazy"></div>
+    </div>
+    <div class="features" style="margin-top:clamp(72px,10vw,120px)">
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg></div>
+        <h3>Copy and paste</h3>
+        <p>Touch and hold the display to copy X with all ten digits, ready for a spreadsheet. Paste numbers written in almost any format, even with a currency sign.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div>
+        <h3>Landscape or upright</h3>
+        <p>The original landscape layout, or an upright layout with five keys across, with the same gold and blue functions on every key.</p>
+      </div>
+      <div class="feature reveal">
+        <div class="ico blue"><svg class="icon" aria-hidden="true"><use href="#i-accessibility"/></svg></div>
+        <h3>Accessible</h3>
+        <p>VoiceOver reads every key and the display. The menu, Settings and the guide follow your text size. Haptics and key click are optional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="platforms">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> iPhone, iPad and Mac</span>
+      <h2>At home on every device.</h2>
+      <p>One app, made for each device. Touch and gestures on iPhone and iPad, keyboard, menus and shortcuts on the Mac.</p>
+    </div>
+    <div class="platforms">
+      <div class="platform reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div>
+        <h3>iPhone</h3>
+        <p class="sub">Your classic calculator, always in your pocket.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Original landscape layout, or upright with five keys across</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Gestures: swipe down for the tape, two-finger tap for registers, swipe left for the back</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Haptic feedback and key click</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Keep Screen On for long programs</li>
+        </ul>
+      </div>
+      <div class="platform reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-tablet"/></svg></div>
+        <h3>iPad</h3>
+        <p class="sub">Big keys, any window size, actual size.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Adapts to any window size, from a small window to full screen</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> <strong>Actual Size:</strong> the calculator at 128 × 79 mm, just like the original</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Upright layout when the window is tall</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> A hardware keyboard presses the calculator's keys</li>
+        </ul>
+      </div>
+      <div class="platform reveal">
+        <div class="ico"><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg></div>
+        <h3>Mac</h3>
+        <p class="sub">A native Mac app, made for the keyboard.</p>
+        <table class="shortcut-table">
+          <tr><td>Switch calculator</td><td><kbd class="mac">⌘1</kbd> <kbd class="mac">⌘2</kbd> <kbd class="mac">⌘3</kbd></td></tr>
+          <tr><td>Stack and registers</td><td><kbd class="mac">⌘I</kbd></td></tr>
+          <tr><td>Paper tape</td><td><kbd class="mac">⌘T</kbd></td></tr>
+          <tr><td>Print program</td><td><kbd class="mac">⌘P</kbd></td></tr>
+          <tr><td>Turn over</td><td><kbd class="mac">⌘B</kbd></td></tr>
+          <tr><td>User's Guide</td><td><kbd class="mac">⌘?</kbd></td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="split reveal" style="margin-top:clamp(64px,9vw,110px)">
+      <div>
+        <span class="chip mac"><svg class="icon" aria-hidden="true"><use href="#i-keyboard"/></svg> On the Mac</span>
+        <h3>Type on your keyboard. Like pressing the keys.</h3>
+        <p>Digits, operators, <kbd class="mac">Return</kbd> for ENTER, <kbd class="mac">f</kbd> and <kbd class="mac">g</kbd> for the prefixes, <kbd class="mac">s</kbd> and <kbd class="mac">r</kbd> for STO and RCL, <kbd class="mac">Shift</kbd>-<kbd class="mac">A</kbd>…<kbd class="mac">F</kbd> for the 16C's hexadecimal digits. Each key goes down and up with yours, so MEM and SHOW work while held.</p>
+        <ul class="ticks">
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Opens at the actual size of the original whenever the screen allows</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Every command in the menu bar, with shortcuts</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Control-click the display for Copy, Paste and every view</li>
+          <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Option-click a key to press it with ON held</li>
+        </ul>
+        <p style="margin-top:20px"><a href="help.html?platform=mac#keyboard">All keyboard shortcuts <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></p>
+      </div>
+      <div class="frame mac"><img src="assets/img/shots/mac-menu-shortcuts.jpg" alt="RPN 1xC on the Mac with the Calculator menu open, showing its keyboard shortcuts" width="1600" height="1000" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg> Screenshots</span>
+      <h2>Take a closer look.</h2>
+    </div>
+    <div class="tabs-wrap">
+      <div class="tabs" role="tablist" aria-label="Device">
+        <button role="tab" id="tab-iphone" aria-controls="g-iphone" aria-selected="true"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> iPhone</button>
+        <button role="tab" id="tab-ipad" aria-controls="g-ipad" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-tablet"/></svg> iPad</button>
+        <button role="tab" id="tab-mac" aria-controls="g-mac" aria-selected="false" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#i-laptop"/></svg> Mac</button>
+      </div>
+    </div>
+<div role="tabpanel" id="g-iphone" aria-labelledby="tab-iphone" data-gallery><div class="gallery cols-4"><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-12C-mortgage.jpg" data-caption="12C: the monthly payment on a 250,000 mortgage"><img src="assets/img/shots/iphone-12C-mortgage-sm.jpg" alt="12C: the monthly payment on a 250,000 mortgage" loading="lazy"><span class="cap">12C: the monthly payment on a 250,000 mortgage</span></button><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-15C-solve.jpg" data-caption="15C: SOLVE finds the square root of 2"><img src="assets/img/shots/iphone-15C-solve-sm.jpg" alt="15C: SOLVE finds the square root of 2" loading="lazy"><span class="cap">15C: SOLVE finds the square root of 2</span></button><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-16C-hex.jpg" data-caption="16C: a 16-bit word in hexadecimal"><img src="assets/img/shots/iphone-16C-hex-sm.jpg" alt="16C: a 16-bit word in hexadecimal" loading="lazy"><span class="cap">16C: a 16-bit word in hexadecimal</span></button><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-12C-paper-tape.jpg" data-caption="Paper tape with NPV, IRR and the mortgage"><img src="assets/img/shots/iphone-12C-paper-tape-sm.jpg" alt="Paper tape with NPV, IRR and the mortgage" loading="lazy"><span class="cap">Paper tape with NPV, IRR and the mortgage</span></button><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-15C-stack-registers.jpg" data-caption="Stack, registers, status and flags"><img src="assets/img/shots/iphone-15C-stack-registers-sm.jpg" alt="Stack, registers, status and flags" loading="lazy"><span class="cap">Stack, registers, status and flags</span></button><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-15C-program-listing.jpg" data-caption="A 15C program listing with keycodes"><img src="assets/img/shots/iphone-15C-program-listing-sm.jpg" alt="A 15C program listing with keycodes" loading="lazy"><span class="cap">A 15C program listing with keycodes</span></button><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-15C-back.jpg" data-caption="The back of the 15C with its reference label"><img src="assets/img/shots/iphone-15C-back-sm.jpg" alt="The back of the 15C with its reference label" loading="lazy"><span class="cap">The back of the 15C with its reference label</span></button><button class="shot" style="--ar:2622/1206" data-full="assets/img/shots/iphone-guide-12C-mortgage.jpg" data-caption="User's Guide: a worked 12C example"><img src="assets/img/shots/iphone-guide-12C-mortgage-sm.jpg" alt="User's Guide: a worked 12C example" loading="lazy"><span class="cap">User's Guide: a worked 12C example</span></button></div><div style="display:flex;justify-content:center;gap:16px;margin-top:16px;flex-wrap:wrap"><div style="width:min(240px,42vw)"><button class="shot" style="--ar:1206/2622" data-full="assets/img/shots/iphone-15C-portrait.jpg" data-caption="The upright layout of the 15C"><img src="assets/img/shots/iphone-15C-portrait-sm.jpg" alt="The upright layout of the 15C" loading="lazy"><span class="cap">The upright layout of the 15C</span></button></div><div style="width:min(240px,42vw)"><button class="shot" style="--ar:1206/2622" data-full="assets/img/shots/iphone-16C-portrait.jpg" data-caption="The upright layout of the 16C"><img src="assets/img/shots/iphone-16C-portrait-sm.jpg" alt="The upright layout of the 16C" loading="lazy"><span class="cap">The upright layout of the 16C</span></button></div></div></div>
+<div role="tabpanel" id="g-ipad" aria-labelledby="tab-ipad" data-gallery hidden><div class="gallery cols-4"><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-12C-mortgage.jpg" data-caption="12C on iPad: the mortgage payment"><img src="assets/img/shots/ipad-12C-mortgage-sm.jpg" alt="12C on iPad: the mortgage payment" loading="lazy"><span class="cap">12C on iPad: the mortgage payment</span></button><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-15C-solve.jpg" data-caption="15C on iPad: SOLVE"><img src="assets/img/shots/ipad-15C-solve-sm.jpg" alt="15C on iPad: SOLVE" loading="lazy"><span class="cap">15C on iPad: SOLVE</span></button><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-16C-hex.jpg" data-caption="16C on iPad in hexadecimal"><img src="assets/img/shots/ipad-16C-hex-sm.jpg" alt="16C on iPad in hexadecimal" loading="lazy"><span class="cap">16C on iPad in hexadecimal</span></button><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-12C-paper-tape.jpg" data-caption="Paper tape on iPad"><img src="assets/img/shots/ipad-12C-paper-tape-sm.jpg" alt="Paper tape on iPad" loading="lazy"><span class="cap">Paper tape on iPad</span></button><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-15C-stack-registers.jpg" data-caption="Stack and registers on iPad"><img src="assets/img/shots/ipad-15C-stack-registers-sm.jpg" alt="Stack and registers on iPad" loading="lazy"><span class="cap">Stack and registers on iPad</span></button><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-15C-program-listing.jpg" data-caption="Program listing on iPad"><img src="assets/img/shots/ipad-15C-program-listing-sm.jpg" alt="Program listing on iPad" loading="lazy"><span class="cap">Program listing on iPad</span></button><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-15C-back.jpg" data-caption="The back of the 15C on iPad"><img src="assets/img/shots/ipad-15C-back-sm.jpg" alt="The back of the 15C on iPad" loading="lazy"><span class="cap">The back of the 15C on iPad</span></button><button class="shot" style="--ar:2752/2064" data-full="assets/img/shots/ipad-guide-15C-solve.jpg" data-caption="User's Guide on iPad: Using SOLVE"><img src="assets/img/shots/ipad-guide-15C-solve-sm.jpg" alt="User's Guide on iPad: Using SOLVE" loading="lazy"><span class="cap">User's Guide on iPad: Using SOLVE</span></button></div><div style="display:flex;justify-content:center;gap:16px;margin-top:16px;flex-wrap:wrap"><div style="width:min(240px,42vw)"><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-15C-portrait.jpg" data-caption="The 15C upright on iPad"><img src="assets/img/shots/ipad-15C-portrait-sm.jpg" alt="The 15C upright on iPad" loading="lazy"><span class="cap">The 15C upright on iPad</span></button></div><div style="width:min(240px,42vw)"><button class="shot" style="--ar:2064/2752" data-full="assets/img/shots/ipad-16C-portrait.jpg" data-caption="The 16C upright on iPad"><img src="assets/img/shots/ipad-16C-portrait-sm.jpg" alt="The 16C upright on iPad" loading="lazy"><span class="cap">The 16C upright on iPad</span></button></div></div></div>
+<div role="tabpanel" id="g-mac" aria-labelledby="tab-mac" data-gallery hidden><div class="gallery cols-5"><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-12C-mortgage.jpg" data-caption="The 12C on the Mac"><img src="assets/img/shots/mac-12C-mortgage-sm.jpg" alt="The 12C on the Mac" loading="lazy"><span class="cap">The 12C on the Mac</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-15C-solve.jpg" data-caption="The 15C on the Mac: SOLVE"><img src="assets/img/shots/mac-15C-solve-sm.jpg" alt="The 15C on the Mac: SOLVE" loading="lazy"><span class="cap">The 15C on the Mac: SOLVE</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-16C-hex.jpg" data-caption="The 16C on the Mac in hexadecimal"><img src="assets/img/shots/mac-16C-hex-sm.jpg" alt="The 16C on the Mac in hexadecimal" loading="lazy"><span class="cap">The 16C on the Mac in hexadecimal</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-menu-shortcuts.jpg" data-caption="The Calculator menu and its keyboard shortcuts"><img src="assets/img/shots/mac-menu-shortcuts-sm.jpg" alt="The Calculator menu and its keyboard shortcuts" loading="lazy"><span class="cap">The Calculator menu and its keyboard shortcuts</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-12C-paper-tape.jpg" data-caption="Paper tape on the Mac"><img src="assets/img/shots/mac-12C-paper-tape-sm.jpg" alt="Paper tape on the Mac" loading="lazy"><span class="cap">Paper tape on the Mac</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-15C-stack-registers.jpg" data-caption="Stack and registers on the Mac"><img src="assets/img/shots/mac-15C-stack-registers-sm.jpg" alt="Stack and registers on the Mac" loading="lazy"><span class="cap">Stack and registers on the Mac</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-15C-program-listing.jpg" data-caption="Program listing on the Mac"><img src="assets/img/shots/mac-15C-program-listing-sm.jpg" alt="Program listing on the Mac" loading="lazy"><span class="cap">Program listing on the Mac</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-guide-15C-solve.jpg" data-caption="User's Guide in its own window"><img src="assets/img/shots/mac-guide-15C-solve-sm.jpg" alt="User's Guide in its own window" loading="lazy"><span class="cap">User's Guide in its own window</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-15C-back.jpg" data-caption="The back of the 15C on the Mac"><img src="assets/img/shots/mac-15C-back-sm.jpg" alt="The back of the 15C on the Mac" loading="lazy"><span class="cap">The back of the 15C on the Mac</span></button><button class="shot" style="--ar:1600/1000" data-full="assets/img/shots/mac-settings.jpg" data-caption="Settings on the Mac"><img src="assets/img/shots/mac-settings-sm.jpg" alt="Settings on the Mac" loading="lazy"><span class="cap">Settings on the Mac</span></button></div></div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <div class="privacy-band reveal">
+      <div class="shield"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div>
+      <div>
+        <h2>Private by design.</h2>
+        <p>No account, no ads, no analytics and no tracking. RPN 1xC collects no data and never connects to the internet. What you calculate stays on your device.</p>
+        <ul>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-eye-off"/></svg> No tracking</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-wifi-off"/></svg> Works offline</li>
+          <li class="chip"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg> Data Not Collected</li>
+        </ul>
+      </div>
+      <a class="btn btn-ghost" href="privacy.html">Privacy Policy <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></a>
+    </div>
+  </div>
+</section>
+<section class="section section-alt" id="independent">
+  <div class="container heritage">
+    <div class="reveal">
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> Heritage</span>
+      <h2>RPN, and the 1xC.</h2>
+      <p class="lead"><strong>RPN</strong> stands for Reverse Polish Notation. Instead of parentheses and an equals key, you key in the numbers first and then the operation: <kbd>3</kbd> <kbd>ENTER</kbd> <kbd>4</kbd> <kbd>+</kbd>. Every intermediate result is shown, and four numbers wait on the stack.</p>
+      <p>In 1981 and 1982 Hewlett-Packard introduced the <strong>Voyager</strong> series, all in the same landscape case of 128 × 79 mm. The C stood for Continuous Memory. <strong>1xC</strong> is the family name for the three models this app is based on: the 12C, the 15C and the 16C.</p>
+      <ol class="timeline" style="margin-top:28px">
+        <li><b>1920s</b><span>Jan Łukasiewicz shows that formulas can be written without parentheses.</span></li>
+        <li><b>1968–1972</b><span>HP builds RPN into the HP 9100A and the HP-35 pocket calculator.</span></li>
+        <li><b>1981</b><span>The HP-12C arrives. It has been made without interruption ever since.</span></li>
+        <li><b>1982</b><span>The HP-15C and HP-16C join the Voyager series.</span></li>
+        <li><b>2026</b><span>RPN 1xC brings all three to iPhone, iPad and Mac.</span></li>
+      </ol>
+    </div>
+    <div>
+      <span class="eyebrow"><svg class="icon" aria-hidden="true"><use href="#i-scale"/></svg> Independent</span>
+      <h2>Written from scratch.</h2>
+      <div class="callout">
+        <svg class="icon" aria-hidden="true"><use href="#i-code"/></svg>
+        <div>
+          <h4>Not a ROM dump. Not an emulator.</h4>
+          <p>RPN 1xC is a separately written app. It recreates the behaviour of the HP&nbsp;12C, HP&nbsp;15C and HP&nbsp;16C, but it contains no HP firmware, no ROM images and no code from HP. Every function, from the stack to SOLVE, was implemented anew in Swift.</p>
+          <p>The calculator faces, the back labels and the display were drawn from scratch for this app, and the User's Guide is original text, not a copy of any HP handbook.</p>
+        </div>
+      </div>
+      <div class="callout legal" id="disclaimer">
+        <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+        <div>
+          <h4>Disclaimer and trademarks</h4>
+          <p>RPN 1xC is an independent app. It is not made, sponsored, endorsed or approved by HP Inc., Hewlett Packard Enterprise or any of their affiliates, and it is not an official HP product.</p>
+          <p>HP, Hewlett-Packard, HP 12C, HP 15C and HP 16C are trademarks of HP Inc. or its affiliates. All other trademarks are the property of their respective owners. The model names are used only to identify the calculators that this app is based on.</p>
+          <p>The app is provided as is. Its results are computed with ten significant digits and are meant to match the originals within that precision, but you should verify any figure before relying on it for financial, engineering or other important decisions.</p>
+          <p>© 2026 Jonas Hedberg. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section" id="download">
+  <div class="container">
+    <div class="cta reveal">
+      <img src="assets/img/icons/icon-512.png" alt="RPN 1xC app icon" width="112" height="112">
+      <h2>Your calculators are waiting.</h2>
+      <p>The 12C, 15C and 16C, for iPhone, iPad and Mac. Requires iOS&nbsp;26, iPadOS&nbsp;26 or macOS&nbsp;26 or later.</p>
+      <div class="actions">
+        <a class="btn btn-store" href="https://apps.apple.com/app/rpn-1xc/id6843621122" rel="noopener" data-appstore><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg><span><small>Download on the</small><b>App Store</b></span></a>
+        <a class="btn btn-ghost" href="help.html">Read the Help <svg class="icon" aria-hidden="true"><use href="#i-book"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="assets/img/icons/icon-64.png" alt="" width="32" height="32"> RPN 1xC</a>
+        <p>The 12C, 15C and 16C classic RPN calculators, recreated key for key for iPhone, iPad and Mac.</p>
+      </div>
+      <div>
+        <h2>App</h2>
+        <ul>
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#calculators">The Calculators</a></li>
+          <li><a href="index.html#platforms">iPhone, iPad &amp; Mac</a></li>
+          <li><a href="index.html#gallery">Screenshots</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="help.html">Help Center</a></li>
+          <li><a href="help.html#getting-started">Getting Started</a></li>
+          <li><a href="help.html?platform=mac#keyboard">Keyboard Shortcuts</a></li>
+          <li><a href="help.html#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Support</h2>
+        <ul>
+          <li><a href="support.html">Get Support</a></li>
+          <li><a href="https://github.com/JonasHedberg/rpn1xc/issues/new?template=bug_report.yml" rel="noopener">Report a Bug</a></li>
+          <li><a href="https://github.com/JonasHedberg/rpn1xc/issues/new?template=feature_request.yml" rel="noopener">Request a Feature</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>© 2026 Jonas Hedberg. All rights reserved. RPN 1xC, its source code, design and User's Guide are the work of Jonas Hedberg.</p>
+      <p>RPN 1xC is an independent app based on the HP&nbsp;12C, HP&nbsp;15C and HP&nbsp;16C calculators. It is a separately written program, not an emulator running HP's firmware or ROM. It is not made, sponsored, endorsed or approved by HP Inc., Hewlett Packard Enterprise or any of their affiliates. HP, Hewlett-Packard, HP 12C, HP 15C and HP 16C are trademarks of HP Inc. or its affiliates, used here only to identify the calculators the app is based on. <a href="index.html#independent">Read the full notice</a>.</p>
+      <p>Apple, iPhone, iPad, Mac, macOS and App Store are trademarks of Apple Inc., registered in the U.S. and other countries.</p>
+    </div>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+  <div class="stage"><img alt=""></div>
+  <p class="lb-cap"></p>
+  <button class="lb-btn lb-close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+  <button class="lb-btn lb-prev" aria-label="Previous"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+  <button class="lb-btn lb-next" aria-label="Next"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+</dialog>
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

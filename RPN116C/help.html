@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Help &amp; User Guide — RPN 116C for Apple Watch</title>
+  <meta name="description" content="Complete user guide for RPN 116C on Apple Watch: RPN basics, the scientific 11C, the programmer 16C, programming, settings, error codes and FAQ.">
+  <meta name="theme-color" content="#08090b">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://jonashedberg.github.io/RPN116C/help.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="RPN 116C — Help &amp; User Guide">
+  <meta property="og:description" content="Learn RPN, the 11C and 16C calculators, programming and more on Apple Watch.">
+  <meta property="og:url" content="https://jonashedberg.github.io/RPN116C/help.html">
+  <meta property="og:image" content="https://jonashedberg.github.io/RPN116C/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/family.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="fam"><nav class="fam-in" aria-label="All calculators"><a href="../">‹ All <span class="fam-home-long">RPN </span>calculators</a><div class="fam-apps"><a href="../rpn1xc/"><span class="fam-pre">RPN </span>1xC</a><div class="fam-watch"><span>Apple Watch</span><a href="../RPN112C/"><span class="fam-pre">RPN </span>112C</a><a href="../RPN116C/" aria-current="true"><span class="fam-pre">RPN </span>116C</a></div></div></nav></div>
+<header class="nav">
+  <nav class="container nav-inner" aria-label="Main">
+    <a class="brand" href="./" aria-label="RPN 116C home">
+      <img src="assets/img/icon-128.png" alt="" width="34" height="34">
+      <span>RPN 116C<small>for Apple Watch</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+      <svg class="icon"><use href="assets/img/icons.svg#menu"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="./#calculators">Calculators</a></li>
+      <li><a href="./#features">Features</a></li>
+      <li><a href="./#gallery">Gallery</a></li>
+      <li><a href="help.html" aria-current="page">Help</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li class="nav-cta"><a class="btn btn-primary btn-sm" href="https://apps.apple.com/se/app/rpn-116c/id6837908043">Get the app</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow"><svg class="icon"><use href="assets/img/icons.svg#book"/></svg>User guide</span>
+      <h1>Help &amp; User Guide</h1>
+      <p class="lead" style="max-width: 720px;">Everything you need to master RPN 116C on Apple Watch — from your first <kbd>ENTER</kbd> to bit operations and programs. The same help is also available in the app: <kbd class="f">f</kbd> <kbd>SET</kbd> on 11C page 2, or tap the display and choose <em>Help</em>.</p>
+    </div>
+  </section>
+
+  <div class="container docs">
+    <aside class="toc" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ol>
+        <li><a href="#start">Getting started</a></li>
+        <li class="sub"><a href="#rpn-basics">RPN basics</a></li>
+        <li class="sub"><a href="#keys">Keys &amp; shifts</a></li>
+        <li><a href="#navigation">Navigating the app</a></li>
+        <li><a href="#calc-11c">11C Scientific</a></li>
+        <li class="sub"><a href="#11c-pages">Keypads</a></li>
+        <li class="sub"><a href="#11c-memory">Memory &amp; registers</a></li>
+        <li class="sub"><a href="#11c-stats">Statistics</a></li>
+        <li><a href="#calc-16c">16C Programmer</a></li>
+        <li class="sub"><a href="#16c-pages">Keypads</a></li>
+        <li class="sub"><a href="#16c-bases">Bases &amp; word size</a></li>
+        <li class="sub"><a href="#16c-logic">Logic &amp; rotations</a></li>
+        <li class="sub"><a href="#16c-arithmetic">Integer arithmetic</a></li>
+        <li class="sub"><a href="#16c-display">Display &amp; FLOAT</a></li>
+        <li class="sub"><a href="#16c-memory">Memory &amp; registers</a></li>
+        <li><a href="#programming">Programming</a></li>
+        <li><a href="#settings">Settings &amp; clearing</a></li>
+        <li><a href="#errors">Error codes</a></li>
+        <li><a href="#differences">Differences from the originals</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+      <a class="btn btn-ghost btn-sm" href="support.html" style="margin-left: 8px;"><svg class="icon"><use href="assets/img/icons.svg#question"/></svg>Still stuck?</a>
+    </aside>
+
+    <article class="prose">
+
+      <!-- ===================== GETTING STARTED ===================== -->
+      <section id="start" data-spy>
+        <div class="section-intro"><span class="ic orange"><svg class="icon"><use href="assets/img/icons.svg#spark"/></svg></span><h2>Getting started</h2></div>
+        <p>RPN 116C is an app for <strong>Apple Watch only</strong> — there is no iPhone, iPad or Mac version. It requires watchOS 26.0 or later and runs entirely on the watch: no account, no internet connection and no companion iPhone app are needed.</p>
+        <ol>
+          <li>Open the App Store on your Apple Watch and search for <strong>RPN 116C</strong>, or open the <a href="https://apps.apple.com/se/app/rpn-116c/id6837908043">App Store link</a> on your iPhone and install it on your paired watch.</li>
+          <li>Launch the app. The first launch opens the scientific <strong>11C</strong>; later launches return to the calculator you used last.</li>
+          <li>Try your first calculation: <kbd class="num">8</kbd> <kbd>ENTER</kbd> <kbd class="num">3</kbd> <kbd>−</kbd> gives <strong>5</strong>.</li>
+        </ol>
+
+        <h3 id="rpn-basics" data-spy>RPN basics</h3>
+        <p>In Reverse Polish Notation you enter the numbers first and the operation last. <kbd>ENTER</kbd> separates two numbers; there is no <kbd>=</kbd> key and no need for parentheses.</p>
+        <p>Numbers live on a four-level <strong>stack</strong> named X, Y, Z and T. X is the value on the display. A two-number operation such as <kbd>+</kbd> combines Y and X, puts the result in X and drops the stack. <strong>LAST X</strong> keeps the value X had before the last operation, so you can recover from a mistake.</p>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#layers"/></svg>Example: (3 + 4) × 5</div>
+          <div class="seq"><kbd class="num">3</kbd> <kbd>ENTER</kbd> <kbd class="num">4</kbd> <kbd>+</kbd> <kbd class="num">5</kbd> <kbd>×</kbd></div>
+          <div class="result">→ 35</div>
+          <p>After <kbd>+</kbd> the 7 waits in X; keying 5 lifts it into Y automatically. Try it in the <a href="./#rpn">interactive demo</a>. The 11C display shows as many decimals as your FIX setting, so results in this guide are written without trailing zeros.</p>
+        </div>
+        <p>For <strong>yˣ</strong>, Y is the base and X the exponent: <kbd class="num">2</kbd> <kbd>ENTER</kbd> <kbd class="num">10</kbd> <kbd class="f">f</kbd> <kbd>×</kbd> (yˣ) gives 1,024.</p>
+
+        <h3 id="keys" data-spy>Keys &amp; shifts</h3>
+        <p>Each key has up to three functions. The large white legend is the primary function. Press <kbd class="f">f</kbd> first for the <span class="of">orange</span> legend, or <kbd class="g">g</kbd> for the <span class="og">blue</span> legend. The display shows <code>f</code> or <code>g</code> while a shift is active.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Key</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>ENTER</kbd></td><td>Separates numbers and copies X into Y. It stays in the same place on every keypad.</td></tr>
+            <tr><td><kbd class="f">f</kbd> <kbd>ENTER</kbd></td><td><strong>CLx</strong> — clears X.</td></tr>
+            <tr><td><kbd class="g">g</kbd> <kbd>ENTER</kbd></td><td><strong>⌫</strong> — deletes the last digit you typed, or the selected program line in PRGM mode.</td></tr>
+            <tr><td><kbd>CHS</kbd></td><td>Changes the sign of the number (also used for negative exponents on the 11C).</td></tr>
+            <tr><td>PREFIX</td><td>Cancels an incomplete command and shows all ten digits of X (11C: page 2 <kbd>PREFIX</kbd>; 16C: <kbd class="g">g</kbd> FLOAT on the 16C Bits page).</td></tr>
+          </tbody>
+        </table></div>
+        <div class="note"><svg class="icon"><use href="assets/img/icons.svg#info"/></svg><p>The first key press after an error dismisses the error message. Press the key again to continue. See <a href="#errors">Error codes</a>.</p></div>
+      </section>
+
+      <!-- ===================== NAVIGATION ===================== -->
+      <section id="navigation" data-spy>
+        <div class="section-intro"><span class="ic blue"><svg class="icon"><use href="assets/img/icons.svg#hand"/></svg></span><h2>Navigating the app</h2></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Gesture</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td>Swipe up on the keypad</td><td>Switch to the scientific <strong>11C</strong>.</td></tr>
+            <tr><td>Swipe down on the keypad</td><td>Switch to the programmer <strong>16C</strong>.</td></tr>
+            <tr><td>Swipe left / right</td><td>Change keypad page within the current calculator. The dots at the bottom show the page.</td></tr>
+            <tr><td>Turn the Digital Crown</td><td>Change keypad page; in panels, scroll or select (stack rows, program lines).</td></tr>
+            <tr><td>Tap the number display</td><td>Open the <strong>RPN Stack</strong> panel with T, Z, Y, X and LAST X. From the panel you can open Registers, Errors, Settings &amp; Flags and Help. In PRGM mode it opens the program editor.</td></tr>
+            <tr><td>Long-press the indicators</td><td>Open <strong>Settings</strong> (11C) or <strong>16C Status</strong> (16C).</td></tr>
+          </tbody>
+        </table></div>
+        <p>Each calculator keeps its own stack, registers, settings and program. Switching never converts numbers between them. Switching is locked while a program is being recorded or is running. Number entry continues when you swipe to another page, so you can key digits on one page and press a function on another.</p>
+
+        <figure class="doc-figure">
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/11c-stack.png" alt="RPN Stack panel" width="422" height="514" loading="lazy"></div><figcaption>Tap the display: RPN Stack</figcaption></figure>
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/16c-status.png" alt="16C Status panel" width="422" height="514" loading="lazy"></div><figcaption>16C Status panel</figcaption></figure>
+        </figure>
+      </section>
+
+      <!-- ===================== 11C ===================== -->
+      <section id="calc-11c" data-spy>
+        <div class="section-intro"><span class="ic orange"><svg class="icon"><use href="assets/img/icons.svg#function"/></svg></span><h2>11C Scientific</h2></div>
+        <p>The 11C is a scientific, programmable calculator inspired by the HP-11C. Swipe up on the keypad to select it. The display shows <code>11C</code> and the angle mode (DEG, RAD or GRAD).</p>
+
+        <h3 id="11c-pages" data-spy>The four keypads</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Page</th><th>Primary keys</th><th><span class="of">f</span> / <span class="og">g</span> functions</th></tr></thead>
+          <tbody>
+            <tr><td>1 · Everyday</td><td>0–9, ., ÷ × − +, CHS</td><td>√x/x², FIX/SCI/ENG and DEG/RAD/GRAD (7 8 9), eˣ/LN, 10ˣ/LOG, 1/x/ABS, yˣ/ˣ√y, %/Δ%, SIN/COS/TAN and inverses (1 2 3), STO/RCL, π/EEX, X↔Y/LAST X, R↓/R↑</td></tr>
+            <tr><td>2 · Advanced &amp; Memory</td><td>n!, nPr, nCr, %T, →P, →R, →H.MS, →RAD, INT, RND, HYP, PREFIX, I, X↔(i), REG, SET</td><td>Γ/lnΓ, →H, →DEG, FRAC, HYP⁻¹, RADIX, X↔I/(i), CL REG, HELP/CL ALL</td></tr>
+            <tr><td>3 · Statistics</td><td>Σ+, Σ−, x̄, s, Σx, Σy, Σx², Σy², L.R., ŷ, r, Σxy, n, Σx,Σy, RAN#, CLΣ</td><td>ȳ, s²/σ, a/b, r²/√r, SEED</td></tr>
+            <tr><td>4 · Programming</td><td>P/R, R/S, SST, MEM, LBL, GTO, GSB, DSE, SF, CF, F?, ISG, x≤y, x&gt;y, x≠y, x=y</td><td>A–E program shortcuts, RTN, CL PRGM, PSE, BST, USER, x&lt;0, x&gt;0, x≠0, x=0</td></tr>
+          </tbody>
+        </table></div>
+
+        <figure class="doc-figure">
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/11c-rpn-arithmetic.png" alt="11C page 1, Everyday" width="422" height="514" loading="lazy"></div><figcaption>Page 1 · Everyday</figcaption></figure>
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/11c-advanced-page.png" alt="11C page 2, Advanced and Memory" width="422" height="514" loading="lazy"></div><figcaption>Page 2 · Advanced &amp; Memory</figcaption></figure>
+        </figure>
+
+        <h4>Formats &amp; angles</h4>
+        <p><kbd class="f">f</kbd> <kbd class="num">7</kbd> / <kbd class="num">8</kbd> / <kbd class="num">9</kbd> selects <strong>FIX</strong>, <strong>SCI</strong> or <strong>ENG</strong> display, followed by a digit 0–9 for the number of decimals. <kbd class="g">g</kbd> <kbd class="num">7</kbd> / <kbd class="num">8</kbd> / <kbd class="num">9</kbd> selects <strong>DEG</strong>, <strong>RAD</strong> or <strong>GRAD</strong>. The display format also controls <strong>RND</strong>.</p>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#angle"/></svg>Example: sin 30°</div>
+          <div class="seq"><kbd class="g">g</kbd> <kbd class="num">7</kbd> (DEG) &nbsp; <kbd class="num">3</kbd><kbd class="num">0</kbd> <kbd class="f">f</kbd> <kbd class="num">1</kbd> (SIN)</div>
+          <div class="result">→ 0.5</div>
+        </div>
+
+        <h4>Scientific functions</h4>
+        <ul>
+          <li><strong>nPr</strong> and <strong>nCr</strong> use n in Y and r in X. <strong>Γ</strong> computes gamma(X); <strong>n!</strong> computes gamma(X+1).</li>
+          <li><strong>%</strong> takes Y as the base; <strong>Δ%</strong> gives the percent change from Y to X; <strong>%T</strong> gives 100 × X / Y.</li>
+          <li><strong>HYP</strong> (or <kbd class="g">g</kbd> HYP for the inverse), then SIN, COS or TAN on page 1, gives the hyperbolic functions.</li>
+          <li><strong>→P</strong> converts x (X) and y (Y) to radius (X) and angle (Y); <strong>→R</strong> converts back. <strong>→H.MS</strong> / <strong>→H</strong> convert between decimal hours and hours.minutes-seconds. <strong>→RAD</strong> / <strong>→DEG</strong> convert values without changing the angle mode.</li>
+        </ul>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#angle"/></svg>Example: polar coordinates of (3, 4)</div>
+          <div class="seq"><kbd class="num">4</kbd> <kbd>ENTER</kbd> <kbd class="num">3</kbd> <kbd>→P</kbd> &nbsp;→ 5 &nbsp;&nbsp; <kbd class="f">f</kbd> <kbd>.</kbd> (X↔Y)</div>
+          <div class="result">→ 53.13010235 (degrees)</div>
+        </div>
+
+        <h3 id="11c-memory" data-spy>Memory &amp; registers</h3>
+        <ul>
+          <li><kbd class="f">f</kbd> <kbd>+</kbd> (STO) or <kbd class="g">g</kbd> <kbd>+</kbd> (RCL) followed by 0–9 selects R0–R9; use <kbd>.</kbd> and a digit for R.0–R.9.</li>
+          <li><strong>Storage arithmetic:</strong> STO followed by +, −, × or ÷ and an address updates a register.</li>
+          <li><strong>I</strong> recalls the index register; STO I stores it. <strong>(i)</strong> addresses the register selected by I, and <strong>X↔(i)</strong> exchanges it with X.</li>
+          <li><strong>REG</strong> on page 2 opens a panel with all 20 registers plus I. <kbd class="g">g</kbd> REG (CL REG) clears them after confirmation.</li>
+        </ul>
+
+        <h3 id="11c-stats" data-spy>Statistics &amp; regression</h3>
+        <p>For each data pair, key <em>y</em> <kbd>ENTER</kbd> <em>x</em> then <kbd>Σ+</kbd>. <kbd>Σ−</kbd> removes a pair you entered by mistake. The sums are kept in R0–R5.</p>
+        <ul>
+          <li><strong>x̄</strong> returns the mean of x in X and the mean of y in Y.</li>
+          <li><strong>s</strong>, <strong>s²</strong> and <strong>σ</strong> return sample standard deviation, sample variance and population standard deviation.</li>
+          <li><strong>L.R.</strong> fits y = a + bx and returns a in X and b in Y. <strong>ŷ</strong> predicts y from the x in X (with r in Y). <strong>r</strong>, <strong>r²</strong> give the correlation.</li>
+          <li><strong>RAN#</strong> returns a random number; <kbd class="f">f</kbd> RAN# (SEED) sets the seed for a reproducible sequence. <strong>CLΣ</strong> clears the statistics registers and the stack.</li>
+        </ul>
+      </section>
+
+      <!-- ===================== 16C ===================== -->
+      <section id="calc-16c" data-spy>
+        <div class="section-intro"><span class="ic blue"><svg class="icon"><use href="assets/img/icons.svg#cpu"/></svg></span><h2>16C Programmer</h2></div>
+        <p>The 16C is a programmer’s calculator inspired by the HP-16C. Swipe down on the keypad to select it. It works with integers in hexadecimal, decimal, octal or binary, with word sizes from 1 to 64 bits. The first time you open it, it starts in <strong>HEX</strong> with a <strong>16-bit</strong> word and <strong>2’s complement</strong>. The display shows <code>16C</code> and the current base; <code>C</code> marks carry and <code>G</code> marks overflow.</p>
+
+        <h3 id="16c-pages" data-spy>The three keypads</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Page</th><th>Primary keys</th><th><span class="of">f</span> / <span class="og">g</span> functions</th></tr></thead>
+          <tbody>
+            <tr><td>1 · 16C Everyday</td><td>0–9, ., ÷ × − +, CHS</td><td><span class="of">f</span>: HEX/DEC/OCT/BIN (÷ × − +), A–C (7 8 9), D–F (4 5 6), WSIZE (1), 2’S (2), UNSGN (3), STO (0), X↔Y (.), R↓ (CHS). <span class="og">g</span>: XOR/AND/NOT/OR (÷ × − +), MASKL/MASKR/#B (7 8 9), SL/SR/ASR (4 5 6), RMD (1), 1’S (2), STATUS (3), RCL (0), WINDOW (.), LAST X (CHS)</td></tr>
+            <tr><td>2 · 16C Bits</td><td>SL, SR, MASKL, MASKR, RL, RR, RLC, RRC, SB, CB, RMD, DBL×, WINDOW, SHOW, WSIZE, FLOAT</td><td>LJ (g SL), ASR (g SR), #B (g MASKL), ABS (g MASKR), √x (f SL), I (f SR), (i) (f MASKL), X↔I (f MASKR), X↔(i) (f SB), R↑ (f SHOW), RLn/RRn/RLCn/RRCn (f), DBLR (f RMD), DBL÷ (f DBL×), ◀ (f WINDOW), ▶ (g WINDOW), STATUS (f WSIZE), EEX (f FLOAT), PREFIX (g FLOAT)</td></tr>
+            <tr><td>3 · Programming</td><td>The same keys as on the 11C, but DSZ and ISZ replace DSE and ISG</td><td><kbd class="f">f</kbd> DSZ is B? (test a bit). See <a href="#programming">Programming</a>.</td></tr>
+          </tbody>
+        </table></div>
+
+        <figure class="doc-figure">
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/16c-hex-arithmetic.png" alt="16C page 1, Everyday" width="422" height="514" loading="lazy"></div><figcaption>Page 1 · 16C Everyday</figcaption></figure>
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/16c-bits-page.png" alt="16C page 2, Bits" width="422" height="514" loading="lazy"></div><figcaption>Page 2 · 16C Bits</figcaption></figure>
+        </figure>
+        <div class="note"><svg class="icon"><use href="assets/img/icons.svg#info"/></svg><p>Swipe left and right (or turn the Digital Crown) to move between the three 16C keypads. The Programming page is shared in design with the 11C but has its own program and its own 16C keys. Number entry continues when you swipe, so you can key digits on one page and press a function on another.</p></div>
+
+        <h3 id="16c-bases" data-spy>Number bases &amp; word size</h3>
+        <ul>
+          <li><strong>Base:</strong> <kbd class="f">f</kbd> followed by <kbd>÷</kbd>, <kbd>×</kbd>, <kbd>−</kbd> or <kbd>+</kbd> selects HEX, DEC, OCT or BIN. DEC is still integer arithmetic.</li>
+          <li><strong>Hexadecimal digits:</strong> <kbd class="f">f</kbd> <kbd class="num">7</kbd>/<kbd class="num">8</kbd>/<kbd class="num">9</kbd> enters A/B/C and <kbd class="f">f</kbd> <kbd class="num">4</kbd>/<kbd class="num">5</kbd>/<kbd class="num">6</kbd> enters D/E/F. The same digits choose register addresses after STO and RCL.</li>
+          <li><strong>Word size:</strong> key the length in the current base and press <kbd class="f">f</kbd> <kbd class="num">1</kbd> (WSIZE). Lengths are 1–64 bits; 0 selects 64. Changing the word size truncates the values on the stack, but stored registers are not altered.</li>
+          <li><strong>Complement mode:</strong> <kbd class="g">g</kbd> <kbd class="num">2</kbd> selects 1’S, <kbd class="f">f</kbd> <kbd class="num">2</kbd> selects 2’S and <kbd class="f">f</kbd> <kbd class="num">3</kbd> selects UNSGN (unsigned).</li>
+          <li><strong>Carry and overflow:</strong> <code>C</code> shows carry (flag 4) and <code>G</code> shows overflow (flag 5). Flag 3 controls leading zeros. <kbd class="g">g</kbd> <kbd class="num">3</kbd> (STATUS) shows the base, word size, complement mode and all six flags.</li>
+        </ul>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#cpu"/></svg>Example: FF + 1 in hexadecimal</div>
+          <div class="seq"><kbd class="f">f</kbd> <kbd class="num">6</kbd> <kbd class="f">f</kbd> <kbd class="num">6</kbd> <kbd>ENTER</kbd> <kbd class="num">1</kbd> <kbd>+</kbd></div>
+          <div class="result">→ 100 (hex)</div>
+        </div>
+
+        <h3 id="16c-logic" data-spy>Logic, shifts &amp; rotations</h3>
+        <ul>
+          <li><strong>Logic:</strong> <kbd class="g">g</kbd> <kbd>×</kbd> (AND), <kbd class="g">g</kbd> <kbd>+</kbd> (OR), <kbd class="g">g</kbd> <kbd>÷</kbd> (XOR) and <kbd class="g">g</kbd> <kbd>−</kbd> (NOT). AND, OR and XOR combine Y and X; NOT inverts X.</li>
+          <li><strong>Shifts:</strong> SL and SR shift X one bit left or right; ASR shifts right and keeps the sign bit. <strong>LJ</strong> left-justifies a word: the justified word ends up in Y and the shift count in X.</li>
+          <li><strong>Rotations:</strong> RL and RR rotate by one bit; RLC and RRC rotate through the carry. The <span class="of">f</span> versions (RLn, RRn, RLCn, RRCn) rotate several bits — put the word in Y and the count in X.</li>
+          <li><strong>Masks &amp; bits:</strong> MASKL and MASKR create a mask of the length in X (up to the word size). <strong>#B</strong> counts the one-bits. <strong>SB</strong> and <strong>CB</strong> set and clear a bit and <strong>B?</strong> tests one: put the word in Y and the bit number in X. Bit numbers start at 0.</li>
+        </ul>
+
+        <h3 id="16c-arithmetic" data-spy>Integer arithmetic</h3>
+        <ul>
+          <li>+, −, × and ÷ use exact bit patterns up to 64 bits. <strong>RMD</strong> returns the remainder of the last integer division.</li>
+          <li><strong>Double-word operations</strong> use up to 128 bits internally. <strong>DBL×</strong> returns the high word in X and the low word in Y. <strong>DBL÷</strong> and <strong>DBLR</strong> take the high word of the dividend in Y, the low word in Z and the divisor in X.</li>
+          <li><strong>ABS</strong> gives the absolute value (<kbd class="g">g</kbd> MASKR on the 16C Bits page).</li>
+        </ul>
+
+        <h3 id="16c-display" data-spy>Display, windows &amp; FLOAT</h3>
+        <ul>
+          <li>The display shows <strong>eight digits</strong> at a time. <strong>WINDOW</strong> (<kbd class="g">g</kbd> <kbd>.</kbd> or the 16C Bits page) and its ◀ ▶ keys show other portions of a long value.</li>
+          <li><strong>SHOW</strong> displays the complete value of X in all four bases without changing the active base.</li>
+          <li><strong>FLOAT</strong> returns to scientific (decimal) arithmetic and selects the number of decimal places. HEX, DEC, OCT or BIN returns to integer mode. The app converts stack and register values numerically between integer and floating point.</li>
+          <li><strong>PREFIX</strong> (<kbd class="g">g</kbd> FLOAT) cancels an incomplete command and shows the full value of X.</li>
+        </ul>
+
+        <h3 id="16c-memory" data-spy>Memory &amp; registers</h3>
+        <ul>
+          <li>The 16C has <strong>32 data registers</strong> plus I. <kbd class="f">f</kbd> <kbd class="num">0</kbd> (STO) and <kbd class="g">g</kbd> <kbd class="num">0</kbd> (RCL) followed by 0–9 or A–F select R0–RF; use <kbd>.</kbd> and an address for the second bank (R.0–R.F).</li>
+          <li><strong>I</strong> is independent of the word size. (i) addresses the register selected by I.</li>
+          <li>Registers beyond the 11C’s 20 are used only by the 16C. Tap the display and choose <em>Registers</em> to see all of them.</li>
+        </ul>
+      </section>
+
+
+      <!-- ===================== PROGRAMMING ===================== -->
+      <section id="programming" data-spy>
+        <div class="section-intro"><span class="ic lcd"><svg class="icon"><use href="assets/img/icons.svg#code"/></svg></span><h2>Programming</h2></div>
+        <p>Both calculators are keystroke-programmable, and each keeps its own saved program. Press <kbd>P/R</kbd> on the Programming page to start recording; the display shows <code>PRGM</code>. Keys you press on any page are stored as instructions instead of being executed. Press <kbd>P/R</kbd> again to finish.</p>
+        <ul>
+          <li><strong>MEM</strong> (or tapping the display in PRGM mode) opens the editor. Tap a line or turn the Digital Crown to select it; new instructions are inserted after the selected line. <kbd class="g">g</kbd> <kbd>ENTER</kbd> deletes the selected line.</li>
+          <li><strong>SST</strong> / <strong>BST</strong> step forward and back. <strong>R/S</strong> starts and stops execution; any key stops a running program. <strong>PSE</strong> shows a result for one second.</li>
+          <li>Execution stops when the app leaves the foreground. A saved program is never restarted automatically.</li>
+        </ul>
+
+        <h3>11C programs</h3>
+        <p>Up to <strong>203 instructions</strong> in a memory that is separate from the 20 data registers. Prefixed operations such as <code>STO + . 3</code>, <code>FIX 4</code> or <code>HYP SIN</code> each count as one instruction.</p>
+        <ul>
+          <li><strong>Labels:</strong> LBL opens a chooser and defines A–E or 0–9. Outside USER mode, <kbd class="f">f</kbd> P/R, R/S, SST, MEM and LBL run programs A–E directly. GTO jumps to a label; GSB calls it as a subroutine, and RTN returns. Up to four nested calls are supported.</li>
+          <li><strong>Conditions:</strong> x≤y, x&gt;y, x≠y, x=y and x&lt;0, x&gt;0, x≠0, x=0. A false test skips the next instruction.</li>
+          <li><strong>Loops:</strong> DSE and ISG use I as <code>nnnnn.xxxyy</code> — counter, three-digit limit and two-digit step (00 means 1). ISG skips when the counter exceeds the limit; DSE skips when it is at or below it.</li>
+          <li><strong>Flags:</strong> SF, CF and F? with flags 0 and 1.</li>
+          <li><strong>Indirect:</strong> GTO I and GSB I jump to a label selected by I (10–14 select A–E); a negative I selects an absolute program line.</li>
+          <li><strong>USER mode</strong> (<kbd class="g">g</kbd> <kbd>MEM</kbd> or Settings): as on the original top row, labels A–E swap places with √x, eˣ, 10ˣ, yˣ and 1/x, so <kbd class="f">f</kbd> <kbd>÷</kbd>, <kbd class="f">f</kbd> <kbd class="num">4</kbd>, <kbd class="f">f</kbd> <kbd class="num">5</kbd>, <kbd class="f">f</kbd> <kbd>×</kbd> and <kbd class="f">f</kbd> <kbd class="num">6</kbd> run programs A–E.</li>
+        </ul>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#code"/></svg>Example: a program that squares a number</div>
+          <div class="seq"><kbd>P/R</kbd> &nbsp; <kbd>LBL</kbd> <kbd>A</kbd> &nbsp; <kbd class="g">g</kbd> <kbd>÷</kbd> (x², page 1) &nbsp; <kbd class="f">f</kbd> <kbd>GSB</kbd> (RTN) &nbsp; <kbd>P/R</kbd></div>
+          <p>Now key <kbd class="num">5</kbd> and press <kbd>GSB</kbd> <kbd>A</kbd>:</p>
+          <div class="result">→ 25</div>
+        </div>
+
+        <h3>16C programs</h3>
+        <p>The 16C has its own saved program of up to <strong>203 instructions</strong> in a memory that is separate from its 32 data registers. The editor, SST/BST and R/S work as on the 11C.</p>
+        <ul>
+          <li><strong>Labels:</strong> LBL defines 0–9 or A–F. GTO jumps to a label; GSB calls it as a subroutine and RTN returns. Up to four nested calls are supported. Indirect GTO and GSB use the absolute value of I to select a label 0–F.</li>
+          <li><strong>Conditions:</strong> x≤y, x&gt;y, x≠y, x=y and x&lt;0, x&gt;0, x≠0, x=0. A false test skips the next instruction.</li>
+          <li><strong>Loops:</strong> <strong>DSZ</strong> and <strong>ISZ</strong> decrement or increment I by one and skip the next instruction when I becomes zero. DSE and ISG are not on the 16C keypads.</li>
+          <li><strong>Bit test:</strong> <strong>B?</strong> (<kbd class="f">f</kbd> DSZ) tests a bit: put the word in Y and the bit number in X. A false test skips the next instruction.</li>
+          <li><strong>Flags:</strong> SF, CF and F? with flags 0–5. Flags 0–2 are program flags; flag 3 controls leading zeros, flag 4 is carry and flag 5 is overflow.</li>
+          <li><strong>Integer mode:</strong> start a recorded integer program with an explicit base command (for example HEX) if it must also run from scientific mode.</li>
+        </ul>
+      </section>
+
+      <!-- ===================== SETTINGS ===================== -->
+      <section id="settings" data-spy>
+        <div class="section-intro"><span class="ic green"><svg class="icon"><use href="assets/img/icons.svg#gear"/></svg></span><h2>Settings &amp; clearing</h2></div>
+        <p>On the 11C, open Settings with <kbd>SET</kbd> on page 2. On either calculator, tap the display and choose <em>Settings &amp; Flags</em>. Long-pressing the indicators opens Settings on the 11C and the 16C Status panel on the 16C. <em>Change settings</em> opens the editable controls; close a panel with the system close button.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Setting</th><th>11C</th><th>16C</th></tr></thead>
+          <tbody>
+            <tr><td>Display format</td><td><kbd class="f">f</kbd> 7/8/9 → FIX/SCI/ENG + digit</td><td>FLOAT + decimal places (floating-point mode)</td></tr>
+            <tr><td>Angle mode</td><td><kbd class="g">g</kbd> 7/8/9 → DEG/RAD/GRAD</td><td>—</td></tr>
+            <tr><td>Decimal point / comma</td><td>page 2 <kbd class="f">f</kbd> PREFIX (RADIX), or Settings</td><td>Settings</td></tr>
+            <tr><td>Number base</td><td>—</td><td><kbd class="f">f</kbd> ÷ × − + → HEX, DEC, OCT, BIN</td></tr>
+            <tr><td>Word size</td><td>—</td><td>length, then <kbd class="f">f</kbd> 1 (WSIZE)</td></tr>
+            <tr><td>Complement mode</td><td>—</td><td><kbd class="g">g</kbd> 2 (1’S), <kbd class="f">f</kbd> 2 (2’S), <kbd class="f">f</kbd> 3 (UNSGN)</td></tr>
+            <tr><td>Flags</td><td>SF/CF 0–1 (program flags)</td><td>SF/CF 0–5: 0–2 program flags, 3 leading zeros, 4 carry (C), 5 overflow (G)</td></tr>
+            <tr><td>USER mode</td><td><kbd class="g">g</kbd> MEM (USER)</td><td>—</td></tr>
+            <tr><td>Random seed</td><td><kbd class="f">f</kbd> RAN# (SEED)</td><td>—</td></tr>
+          </tbody>
+        </table></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Clear</th><th>11C</th><th>16C</th></tr></thead>
+          <tbody>
+            <tr><td>X</td><td colspan="2"><kbd class="f">f</kbd> <kbd>ENTER</kbd> (CLx)</td></tr>
+            <tr><td>Statistics</td><td>CLΣ (page 3)</td><td>—</td></tr>
+            <tr><td>Registers</td><td><kbd class="g">g</kbd> REG (CL REG) *</td><td>—</td></tr>
+            <tr><td>Program</td><td colspan="2"><kbd class="g">g</kbd> P/R (CL PRGM) * on the Programming page</td></tr>
+            <tr><td>Everything</td><td><kbd class="g">g</kbd> SET (CL ALL) *</td><td>—</td></tr>
+          </tbody>
+        </table></div>
+        <p class="muted">* Asks for confirmation. CL PRGM outside PRGM mode only moves to the start of the program.</p>
+      </section>
+
+      <!-- ===================== ERRORS ===================== -->
+      <section id="errors" data-spy>
+        <div class="section-intro"><span class="ic orange"><svg class="icon"><use href="assets/img/icons.svg#alert"/></svg></span><h2>Error codes</h2></div>
+        <p>When an operation is not possible, the display shows <code>Error n</code>. The next key press dismisses it. Results larger than 9.999999999 × 10⁹⁹ show ±9.999999999 99 without an error; results smaller than 10⁻⁹⁹ become zero.</p>
+        <h3>11C</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Code</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Error 0</td><td>Invalid mathematical operation: division by zero, 1/x of 0, LN or LOG of x ≤ 0, yˣ with y = 0 and x ≤ 0, n! of a negative integer, or another invalid argument.</td></tr>
+            <tr><td>Error 1</td><td>Storage register overflow from STO +, −, × or ÷; the register keeps its previous value.</td></tr>
+            <tr><td>Error 2</td><td>Insufficient or invalid statistics, such as too few samples or no variation for regression.</td></tr>
+            <tr><td>Error 3</td><td>Invalid register address or index. Indirect address 20 selects I itself.</td></tr>
+            <tr><td>Error 4</td><td>Invalid program operation: missing label, line out of range, invalid command in context, empty program, or program memory full (203 instructions).</td></tr>
+            <tr><td>Error 5</td><td>Subroutines nested more than four levels deep.</td></tr>
+            <tr><td>Error 6</td><td>Invalid flag number — only flags 0 and 1 exist.</td></tr>
+          </tbody>
+        </table></div>
+        <h3>16C</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Code</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Error 0</td><td>Invalid mathematical operation: division by zero, an invalid conversion or an unsupported integer operation. Digits that do not fit the base or word size are ignored.</td></tr>
+            <tr><td>Error 1</td><td>Invalid setting: flag numbers must be 0–5, display windows 0–7, and FLOAT decimal places 0–9 or scientific notation.</td></tr>
+            <tr><td>Error 2</td><td>An argument exceeds the word size, bit position, mask length or rotation count. WSIZE accepts 0–64 (0 selects 64 bits). Bit positions start at 0 and must be less than the word size. Mask lengths may equal the word size. Multiple rotations allow up to the word size, or one more when rotating through carry.</td></tr>
+            <tr><td>Error 3</td><td>Invalid register address, index or register-selection sequence. The 16C has 32 data registers; an indirect index must select an available register.</td></tr>
+            <tr><td>Error 4</td><td>Invalid program operation or address: missing label, line out of range, invalid command in context, empty program, or program memory full (203 instructions).</td></tr>
+            <tr><td>Error 5</td><td>Subroutines nested more than four levels deep.</td></tr>
+            <tr><td>Error 6</td><td>Invalid decimal register contents in FLOAT mode, including I. Recall, exchange and indirect operations need valid decimal contents.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <!-- ===================== DIFFERENCES ===================== -->
+      <section id="differences" data-spy>
+        <div class="section-intro"><span class="ic lcd"><svg class="icon"><use href="assets/img/icons.svg#cpu"/></svg></span><h2>Differences from the originals</h2></div>
+        <p>RPN 116C is an independent app written from scratch in Swift. It is <strong>not a ROM dump or emulator</strong> and contains no HP software. It is inspired by the HP-11C and HP-16C, and aims to feel familiar while making the most of Apple Watch.</p>
+        <ul>
+          <li><strong>Precision:</strong> results are rounded to 10 significant digits and transcendental functions use double-precision arithmetic. Rare edge cases can differ in the last digit.</li>
+          <li><strong>Separate memory:</strong> program memory (203 instructions) is separate from the data registers — 20 plus I on the 11C, 32 plus I on the 16C. On the originals, long programs took storage registers; here they never do.</li>
+          <li><strong>Program editor:</strong> shows readable instruction names instead of the original key codes, because the watch keypads are arranged differently.</li>
+          <li><strong>16C floating point:</strong> the app converts stack and register values numerically between integer and floating point instead of exposing the original hardware’s internal floating-point encoding. Values that exceed double precision may be rounded.</li>
+          <li><strong>Random numbers:</strong> RAN# uses its own reproducible generator, so sequences differ from the HP-11C.</li>
+          <li><strong>Not included:</strong> hardware self-tests, the low-battery indicator and power-loss messages (watchOS manages power).</li>
+          <li><strong>Additions:</strong> some empty legends carry useful extras, such as SET/HELP and REG on the 11C.</li>
+        </ul>
+        <div class="note warn"><svg class="icon"><use href="assets/img/icons.svg#alert"/></svg><p>Results are provided as is. Please double-check calculations before relying on them for important financial, legal or engineering decisions.</p></div>
+      </section>
+
+      <!-- ===================== FAQ ===================== -->
+      <section id="faq" data-spy>
+        <div class="section-intro"><span class="ic blue"><svg class="icon"><use href="assets/img/icons.svg#question"/></svg></span><h2>Frequently asked questions</h2></div>
+        <div class="faq">
+          <details><summary>Can I use RPN 116C on iPhone, iPad or Mac?</summary><div class="answer"><p>No. RPN 116C is designed exclusively for Apple Watch. You can buy and install it from the App Store on your iPhone, but the calculator itself runs only on the watch.</p></div></details>
+          <details><summary>Which Apple Watch models are supported?</summary><div class="answer"><p>Any Apple Watch that runs watchOS 26.0 or later. The keypads adapt to every screen size, from 40 mm to Apple Watch Ultra.</p></div></details>
+          <details><summary>Do I need my iPhone nearby or an internet connection?</summary><div class="answer"><p>No. The app runs entirely on the watch and works without a network connection.</p></div></details>
+          <details><summary>Why does my result differ slightly from another calculator?</summary><div class="answer"><p>On the 11C the display rounds to the current FIX setting while calculations keep full precision. Use PREFIX to see all ten digits of X. Results are rounded to ten significant digits, so rare edge cases can differ in the last digit.</p></div></details>
+          <details><summary>How do I enter A–F on the 16C?</summary><div class="answer"><p>Press <kbd class="f">f</kbd> and a digit key: 7, 8, 9 give A, B, C and 4, 5, 6 give D, E, F. Digits that do not fit the current base are ignored.</p></div></details>
+          <details><summary>How do I change the word size?</summary><div class="answer"><p>Key the number of bits in the current base and press <kbd class="f">f</kbd> <kbd class="num">1</kbd> (WSIZE). Lengths are 1–64; 0 selects 64 bits.</p></div></details>
+          <details><summary>How do I switch to a decimal comma?</summary><div class="answer"><p>Use RADIX: <kbd class="f">f</kbd> PREFIX on 11C page 2. You can also change it in Settings, on either calculator. Digit grouping changes to match.</p></div></details>
+          <details><summary>Are my numbers and programs saved?</summary><div class="answer"><p>Yes. Stack, registers, modes, flags, integer settings and programs are saved automatically on the watch, separately for the 11C and 16C. Deleting the app removes them.</p></div></details>
+          <details><summary>Why did my program stop?</summary><div class="answer"><p>Programs stop when you press any key, when the app leaves the foreground (for example when the watch screen goes to sleep), on a R/S instruction, or on an error. Restart with <kbd>R/S</kbd>.</p></div></details>
+          <details><summary>Why can't I switch calculators?</summary><div class="answer"><p>Switching is locked while a program is being recorded (PRGM) or is running. Press <kbd>P/R</kbd> to finish recording, or any key to stop the program.</p></div></details>
+          <details><summary>How do I reset everything?</summary><div class="answer"><p>On the 11C, use CL ALL: <kbd class="g">g</kbd> SET on page 2. You will be asked to confirm. Deleting the app removes all saved data.</p></div></details>
+          <details><summary>Is the app available in other languages?</summary><div class="answer"><p>The interface is in English. Keys use standard mathematical notation.</p></div></details>
+        </div>
+        <div class="note ok" style="margin-top: 30px;"><svg class="icon"><use href="assets/img/icons.svg#question"/></svg><p>Didn't find your answer? Visit <a href="support.html">Support</a> to ask a question or report a problem through GitHub Issues.</p></div>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./"><img src="assets/img/icon-128.png" alt="" width="34" height="34"><span>RPN 116C<small>for Apple Watch</small></span></a>
+        <p class="footer-about">Scientific and programmer RPN calculators for Apple Watch, inspired by the HP-11C and HP-16C.</p>
+      </div>
+      <div>
+        <h4>App</h4>
+        <ul>
+          <li><a href="./#calculators">Calculators</a></li>
+          <li><a href="./#features">Features</a></li>
+          <li><a href="./#gallery">Gallery</a></li>
+          <li><a href="https://apps.apple.com/se/app/rpn-116c/id6837908043">App Store</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="help.html">User guide</a></li>
+          <li><a href="help.html#faq">FAQ</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="https://github.com/JonasHedberg/RPN116C/issues">GitHub Issues</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="./#disclaimer">HP disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>RPN 116C is an independent app and is not affiliated with, endorsed by or sponsored by HP Inc. or Hewlett-Packard. HP, HP-11C and HP-16C are trademarks of their respective owners. The app contains no HP ROM or firmware.</p>
+      <p>Apple, the Apple logo, Apple Watch, watchOS and Digital Crown are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Jonas Hedberg. All rights reserved.</span>
+      <span>Made for Apple Watch</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>

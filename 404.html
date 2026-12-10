@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | RPN calculators</title>
+<meta name="robots" content="noindex">
+<script>
+/* GitHub Pages paths are case sensitive. Send /RPN1xC/, /rpn112c/ and so on to the right folder. */
+(function () {
+  var folders = { rpn1xc: "rpn1xc", rpn112c: "RPN112C", rpn116c: "RPN116C" };
+  var m = location.pathname.match(/^\/([^\/]+)(\/.*)?$/);
+  if (!m) return;
+  var right = folders[m[1].toLowerCase()];
+  if (right && right !== m[1]) location.replace("/" + right + (m[2] || "/") + location.search + location.hash);
+})();
+</script>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/home.css">
+<style>
+  .nf { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 22px; padding: 24px; text-align: center; }
+  .nf-lcd { background: #b9bfaa; color: #1b1a17; border: 8px solid #d2ac66; border-radius: 10px; padding: 14px 40px; font-weight: 700; font-size: 2rem; font-stretch: 125%; }
+</style>
+</head>
+<body>
+<main class="nf">
+  <p class="nf-lcd" aria-hidden="true">Error 404</p>
+  <h1>Page not found</h1>
+  <p>The address may have changed. Start again from one of these.</p>
+  <p class="actions" style="justify-content:center">
+    <a class="btn btn-brass" href="/">All calculators</a>
+    <a href="/rpn1xc/">RPN 1xC</a>
+    <a href="/RPN112C/">RPN 112C</a>
+    <a href="/RPN116C/">RPN 116C</a>
+  </p>
+</main>
+</body>
+</html>

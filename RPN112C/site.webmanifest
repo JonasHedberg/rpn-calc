@@ -1,0 +1,13 @@
+{
+  "name": "RPN 112C",
+  "short_name": "RPN 112C",
+  "description": "Scientific and financial RPN calculators for Apple Watch.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#08090b",
+  "theme_color": "#08090b",
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

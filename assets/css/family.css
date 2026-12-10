@@ -1,0 +1,30 @@
+/* Slim bar shared by all three app sites. Links back to the landing page and between apps. */
+.fam { background: #0f0e0d; border-bottom: 1px solid #36322b; font-size: 13px; line-height: 1.3; }
+.fam-in { display: flex; align-items: center; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap; max-width: 1200px; margin: 0 auto; padding: 5px 24px; }
+.fam a { color: #b3ad9f; text-decoration: none; padding: 7px 0; white-space: nowrap; display: inline-block; }
+.fam a:hover { color: #f2efe6; text-decoration: underline; }
+.fam a[aria-current] { color: #e3c283; font-weight: 700; }
+.fam a:focus-visible { outline: 2px solid #62b7de; outline-offset: 2px; }
+.fam-apps { display: flex; align-items: center; gap: 22px; }
+.fam-watch { display: flex; align-items: center; gap: 14px; border-left: 1px solid #4a443a; padding-left: 22px; }
+.fam-watch > span { color: #eda51f; }
+
+/* Link to the sister app, on the two Apple Watch home pages */
+.sister { padding: 0 0 56px; }
+.sister-in { display: flex; align-items: center; justify-content: space-between; gap: 18px 32px; flex-wrap: wrap; border-top: 1px solid rgba(255, 255, 255, .12); border-bottom: 1px solid rgba(255, 255, 255, .12); padding: 26px 0; }
+.sister-app { display: flex; align-items: center; gap: 16px; }
+.sister-app img { width: 56px; height: 56px; border-radius: 13px; }
+.sister h2 { font-size: 1.2rem; margin: 0 0 4px; }
+.sister p { margin: 0; font-size: .95rem; opacity: .75; max-width: 62ch; }
+
+@media (max-width: 560px) {
+  .fam-in { padding-inline: 16px; font-size: 12.5px; }
+  .fam-home-long, .fam-watch > span, .fam-pre { display: none; }
+  .fam-apps { gap: 16px; }
+  .fam-watch { padding-left: 16px; }
+}
+@media print { .fam, .sister { display: none; } }
+
+/* Fix on the Apple Watch sites: the menu link colour overrode the "Get the app" button text. */
+.nav-links .nav-cta a.btn-primary,
+.nav-links .nav-cta a.btn-primary:hover { color: #1b0f02; background: linear-gradient(180deg, #ff9b3d, #e57a17); font-weight: 700; }

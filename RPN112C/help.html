@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Help &amp; User Guide — RPN 112C for Apple Watch</title>
+  <meta name="description" content="Complete user guide for RPN 112C on Apple Watch: RPN basics, the scientific 11C, the financial 12C, programming, settings, error codes and FAQ.">
+  <meta name="theme-color" content="#08090b">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://jonashedberg.github.io/RPN112C/help.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="RPN 112C — Help &amp; User Guide">
+  <meta property="og:description" content="Learn RPN, the 11C and 12C calculators, programming and more on Apple Watch.">
+  <meta property="og:url" content="https://jonashedberg.github.io/RPN112C/help.html">
+  <meta property="og:image" content="https://jonashedberg.github.io/RPN112C/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/family.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="fam"><nav class="fam-in" aria-label="All calculators"><a href="../">‹ All <span class="fam-home-long">RPN </span>calculators</a><div class="fam-apps"><a href="../rpn1xc/"><span class="fam-pre">RPN </span>1xC</a><div class="fam-watch"><span>Apple Watch</span><a href="../RPN112C/" aria-current="true"><span class="fam-pre">RPN </span>112C</a><a href="../RPN116C/"><span class="fam-pre">RPN </span>116C</a></div></div></nav></div>
+<header class="nav">
+  <nav class="container nav-inner" aria-label="Main">
+    <a class="brand" href="./" aria-label="RPN 112C home">
+      <img src="assets/img/icon-128.png" alt="" width="34" height="34">
+      <span>RPN 112C<small>for Apple Watch</small></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+      <svg class="icon"><use href="assets/img/icons.svg#menu"/></svg>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="./#calculators">Calculators</a></li>
+      <li><a href="./#features">Features</a></li>
+      <li><a href="./#gallery">Gallery</a></li>
+      <li><a href="help.html" aria-current="page">Help</a></li>
+      <li><a href="support.html">Support</a></li>
+      <li><a href="privacy.html">Privacy</a></li>
+      <li class="nav-cta"><a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/rpn-112c/id6843291913">Get the app</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow"><svg class="icon"><use href="assets/img/icons.svg#book"/></svg>User guide</span>
+      <h1>Help &amp; User Guide</h1>
+      <p class="lead" style="max-width: 720px;">Everything you need to master RPN 112C on Apple Watch — from your first <kbd>ENTER</kbd> to cash-flow analysis and programs. The same help is also available in the app: <kbd class="f">f</kbd> <kbd>SET</kbd> on the 11C, or <kbd class="g">g</kbd> <kbd>÷</kbd> on the 12C.</p>
+    </div>
+  </section>
+
+  <div class="container docs">
+    <aside class="toc" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ol>
+        <li><a href="#start">Getting started</a></li>
+        <li class="sub"><a href="#rpn-basics">RPN basics</a></li>
+        <li class="sub"><a href="#keys">Keys &amp; shifts</a></li>
+        <li><a href="#navigation">Navigating the app</a></li>
+        <li><a href="#calc-11c">11C Scientific</a></li>
+        <li class="sub"><a href="#11c-pages">Keypads</a></li>
+        <li class="sub"><a href="#11c-memory">Memory &amp; registers</a></li>
+        <li class="sub"><a href="#11c-stats">Statistics</a></li>
+        <li><a href="#calc-12c">12C Financial</a></li>
+        <li class="sub"><a href="#tvm">Time value of money</a></li>
+        <li class="sub"><a href="#amort">Amortization &amp; interest</a></li>
+        <li class="sub"><a href="#cashflow">NPV &amp; IRR</a></li>
+        <li class="sub"><a href="#bonds">Bonds</a></li>
+        <li class="sub"><a href="#depreciation">Depreciation</a></li>
+        <li class="sub"><a href="#dates">Dates</a></li>
+        <li class="sub"><a href="#12c-stats">Statistics &amp; percent</a></li>
+        <li><a href="#programming">Programming</a></li>
+        <li><a href="#settings">Settings &amp; clearing</a></li>
+        <li><a href="#errors">Error codes</a></li>
+        <li><a href="#differences">Differences from the originals</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+      <a class="btn btn-ghost btn-sm" href="support.html" style="margin-left: 8px;"><svg class="icon"><use href="assets/img/icons.svg#question"/></svg>Still stuck?</a>
+    </aside>
+
+    <article class="prose">
+
+      <!-- ===================== GETTING STARTED ===================== -->
+      <section id="start" data-spy>
+        <div class="section-intro"><span class="ic orange"><svg class="icon"><use href="assets/img/icons.svg#spark"/></svg></span><h2>Getting started</h2></div>
+        <p>RPN 112C is an app for <strong>Apple Watch only</strong> — there is no iPhone, iPad or Mac version. It requires watchOS 26.0 or later and runs entirely on the watch: no account, no internet connection and no companion iPhone app are needed.</p>
+        <ol>
+          <li>Open the App Store on your Apple Watch and search for <strong>RPN 112C</strong>, or open the <a href="https://apps.apple.com/app/rpn-112c/id6843291913">App Store link</a> on your iPhone and install it on your paired watch.</li>
+          <li>Launch the app. The first launch opens the scientific <strong>11C</strong>; later launches return to the calculator you used last.</li>
+          <li>Try your first calculation: <kbd class="num">8</kbd> <kbd>ENTER</kbd> <kbd class="num">3</kbd> <kbd>−</kbd> gives <strong>5</strong>.</li>
+        </ol>
+
+        <h3 id="rpn-basics" data-spy>RPN basics</h3>
+        <p>In Reverse Polish Notation you enter the numbers first and the operation last. <kbd>ENTER</kbd> separates two numbers; there is no <kbd>=</kbd> key and no need for parentheses.</p>
+        <p>Numbers live on a four-level <strong>stack</strong> named X, Y, Z and T. X is the value on the display. A two-number operation such as <kbd>+</kbd> combines Y and X, puts the result in X and drops the stack. <strong>LAST X</strong> keeps the value X had before the last operation, so you can recover from a mistake.</p>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#layers"/></svg>Example: (3 + 4) × 5</div>
+          <div class="seq"><kbd class="num">3</kbd> <kbd>ENTER</kbd> <kbd class="num">4</kbd> <kbd>+</kbd> <kbd class="num">5</kbd> <kbd>×</kbd></div>
+          <div class="result">→ 35.00</div>
+          <p>After <kbd>+</kbd> the 7 waits in X; keying 5 lifts it into Y automatically. Try it in the <a href="./#rpn">interactive demo</a>.</p>
+        </div>
+        <p>For <strong>yˣ</strong>, Y is the base and X the exponent: <kbd class="num">2</kbd> <kbd>ENTER</kbd> <kbd class="num">10</kbd> <kbd class="f">f</kbd> <kbd>×</kbd> (yˣ) gives 1,024.</p>
+
+        <h3 id="keys" data-spy>Keys &amp; shifts</h3>
+        <p>Each key has up to three functions. The large white legend is the primary function. Press <kbd class="f">f</kbd> first for the <span class="of">orange</span> legend, or <kbd class="g">g</kbd> for the <span class="og">blue</span> legend. The display shows <code>f</code> or <code>g</code> while a shift is active.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Key</th><th>What it does</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>ENTER</kbd></td><td>Separates numbers and copies X into Y. It stays in the same place on every keypad.</td></tr>
+            <tr><td><kbd class="f">f</kbd> <kbd>ENTER</kbd></td><td><strong>CLx</strong> — clears X.</td></tr>
+            <tr><td><kbd class="g">g</kbd> <kbd>ENTER</kbd></td><td><strong>⌫</strong> — deletes the last digit you typed, or the selected program line in PRGM mode.</td></tr>
+            <tr><td><kbd>CHS</kbd></td><td>Changes the sign of the number (also used for negative exponents).</td></tr>
+            <tr><td>PREFIX</td><td>Cancels an incomplete command and shows all ten digits of X (11C: page 2 <kbd>PREFIX</kbd>; 12C: <kbd class="f">f</kbd> <kbd>−</kbd>).</td></tr>
+          </tbody>
+        </table></div>
+        <div class="note"><svg class="icon"><use href="assets/img/icons.svg#info"/></svg><p>The first key press after an error dismisses the error message. Press the key again to continue. See <a href="#errors">Error codes</a>.</p></div>
+      </section>
+
+      <!-- ===================== NAVIGATION ===================== -->
+      <section id="navigation" data-spy>
+        <div class="section-intro"><span class="ic blue"><svg class="icon"><use href="assets/img/icons.svg#hand"/></svg></span><h2>Navigating the app</h2></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Gesture</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td>Swipe up on the keypad</td><td>Switch to the scientific <strong>11C</strong>.</td></tr>
+            <tr><td>Swipe down on the keypad</td><td>Switch to the financial <strong>12C</strong>.</td></tr>
+            <tr><td>Swipe left / right</td><td>Change keypad page within the current calculator. The dots at the bottom show the page.</td></tr>
+            <tr><td>Turn the Digital Crown</td><td>Change keypad page; in panels, scroll or select (stack rows, program lines).</td></tr>
+            <tr><td>Tap the number display</td><td>Open the <strong>RPN Stack</strong> panel with T, Z, Y, X and LAST X. In PRGM mode it opens the program editor.</td></tr>
+            <tr><td>Long-press the indicators</td><td>Open <strong>Settings</strong> (11C) or <strong>12C Status</strong> (12C).</td></tr>
+          </tbody>
+        </table></div>
+        <p>Each calculator keeps its own stack, registers, settings and program. Switching never converts numbers between them. Switching is locked while a program is being recorded or is running. Number entry continues when you swipe to another page, so you can key digits on one page and press a function on another.</p>
+        <figure class="doc-figure">
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/rpn-stack.webp" alt="RPN Stack panel" width="422" height="514" loading="lazy"></div><figcaption>Tap the display: RPN Stack</figcaption></figure>
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/12c-status.webp" alt="12C Status panel" width="422" height="514" loading="lazy"></div><figcaption>Long-press the indicators: 12C Status</figcaption></figure>
+        </figure>
+      </section>
+
+      <!-- ===================== 11C ===================== -->
+      <section id="calc-11c" data-spy>
+        <div class="section-intro"><span class="ic orange"><svg class="icon"><use href="assets/img/icons.svg#function"/></svg></span><h2>11C Scientific</h2></div>
+        <p>The 11C is a scientific, programmable calculator inspired by the HP-11C. Swipe up on the keypad to select it. The display shows <code>11C</code> and the angle mode (DEG, RAD or GRAD).</p>
+
+        <h3 id="11c-pages" data-spy>The four keypads</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Page</th><th>Primary keys</th><th><span class="of">f</span> / <span class="og">g</span> functions</th></tr></thead>
+          <tbody>
+            <tr><td>1 · Everyday</td><td>0–9, ., ÷ × − +, CHS</td><td>√x/x², FIX/SCI/ENG and DEG/RAD/GRAD (7 8 9), eˣ/LN, 10ˣ/LOG, 1/x/ABS, yˣ/ˣ√y, %/Δ%, SIN/COS/TAN and inverses (1 2 3), STO/RCL, π/EEX, X↔Y/LAST X, R↓/R↑</td></tr>
+            <tr><td>2 · Advanced &amp; Memory</td><td>n!, nPr, nCr, %T, →P, →R, →H.MS, →RAD, INT, RND, HYP, PREFIX, I, X↔(i), REG, SET</td><td>Γ/lnΓ, →H, →DEG, FRAC, HYP⁻¹, RADIX, X↔I/(i), CL REG, HELP/CL ALL</td></tr>
+            <tr><td>3 · Statistics</td><td>Σ+, Σ−, x̄, s, Σx, Σy, Σx², Σy², L.R., ŷ, r, Σxy, n, Σx,Σy, RAN#, CLΣ</td><td>ȳ, s²/σ, a/b, r²/√r, SEED</td></tr>
+            <tr><td>4 · Programming</td><td>P/R, R/S, SST, MEM, LBL, GTO, GSB, DSE, SF, CF, F?, ISG, x≤y, x&gt;y, x≠y, x=y</td><td>A–E program shortcuts, RTN, CL PRGM, PSE, BST, USER, x&lt;0, x&gt;0, x≠0, x=0</td></tr>
+          </tbody>
+        </table></div>
+        <figure class="doc-figure">
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/11c-rpn-arithmetic.webp" alt="11C page 1, Everyday" width="422" height="514" loading="lazy"></div><figcaption>Page 1 · Everyday</figcaption></figure>
+          <figure><div class="watch"><span class="side-btn"></span><img src="assets/img/screens/11c-scientific-page.webp" alt="11C page 2, Advanced and Memory" width="422" height="514" loading="lazy"></div><figcaption>Page 2 · Advanced &amp; Memory</figcaption></figure>
+        </figure>
+
+        <h4>Formats &amp; angles</h4>
+        <p><kbd class="f">f</kbd> <kbd class="num">7</kbd> / <kbd class="num">8</kbd> / <kbd class="num">9</kbd> selects <strong>FIX</strong>, <strong>SCI</strong> or <strong>ENG</strong> display, followed by a digit 0–9 for the number of decimals. <kbd class="g">g</kbd> <kbd class="num">7</kbd> / <kbd class="num">8</kbd> / <kbd class="num">9</kbd> selects <strong>DEG</strong>, <strong>RAD</strong> or <strong>GRAD</strong>. The display format also controls <strong>RND</strong>.</p>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#angle"/></svg>Example: sin 30°</div>
+          <div class="seq"><kbd class="g">g</kbd> <kbd class="num">7</kbd> (DEG) &nbsp; <kbd class="num">3</kbd><kbd class="num">0</kbd> <kbd class="f">f</kbd> <kbd class="num">1</kbd> (SIN)</div>
+          <div class="result">→ 0.50</div>
+        </div>
+
+        <h4>Scientific functions</h4>
+        <ul>
+          <li><strong>nPr</strong> and <strong>nCr</strong> use n in Y and r in X. <strong>Γ</strong> computes gamma(X); <strong>n!</strong> computes gamma(X+1).</li>
+          <li><strong>%</strong> takes Y as the base; <strong>Δ%</strong> gives the percent change from Y to X; <strong>%T</strong> gives 100 × X / Y.</li>
+          <li><strong>HYP</strong> (or <kbd class="g">g</kbd> HYP for the inverse), then SIN, COS or TAN on page 1, gives the hyperbolic functions.</li>
+          <li><strong>→P</strong> converts x (X) and y (Y) to radius (X) and angle (Y); <strong>→R</strong> converts back. <strong>→H.MS</strong> / <strong>→H</strong> convert between decimal hours and hours.minutes-seconds. <strong>→RAD</strong> / <strong>→DEG</strong> convert values without changing the angle mode.</li>
+        </ul>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#angle"/></svg>Example: polar coordinates of (3, 4)</div>
+          <div class="seq"><kbd class="num">4</kbd> <kbd>ENTER</kbd> <kbd class="num">3</kbd> <kbd>→P</kbd> &nbsp;→ 5.00 &nbsp;&nbsp; <kbd class="f">f</kbd> <kbd>.</kbd> (X↔Y)</div>
+          <div class="result">→ 53.13 (degrees)</div>
+        </div>
+
+        <h3 id="11c-memory" data-spy>Memory &amp; registers</h3>
+        <ul>
+          <li><kbd class="f">f</kbd> <kbd>+</kbd> (STO) or <kbd class="g">g</kbd> <kbd>+</kbd> (RCL) followed by 0–9 selects R0–R9; use <kbd>.</kbd> and a digit for R.0–R.9.</li>
+          <li><strong>Storage arithmetic:</strong> STO followed by +, −, × or ÷ and an address updates a register.</li>
+          <li><strong>I</strong> recalls the index register; STO I stores it. <strong>(i)</strong> addresses the register selected by I, and <strong>X↔(i)</strong> exchanges it with X.</li>
+          <li><strong>REG</strong> on page 2 opens a panel with all 20 registers plus I. <kbd class="g">g</kbd> REG (CL REG) clears them after confirmation.</li>
+        </ul>
+
+        <h3 id="11c-stats" data-spy>Statistics &amp; regression</h3>
+        <p>For each data pair, key <em>y</em> <kbd>ENTER</kbd> <em>x</em> then <kbd>Σ+</kbd>. <kbd>Σ−</kbd> removes a pair you entered by mistake. The sums are kept in R0–R5.</p>
+        <ul>
+          <li><strong>x̄</strong> returns the mean of x in X and the mean of y in Y.</li>
+          <li><strong>s</strong>, <strong>s²</strong> and <strong>σ</strong> return sample standard deviation, sample variance and population standard deviation.</li>
+          <li><strong>L.R.</strong> fits y = a + bx and returns a in X and b in Y. <strong>ŷ</strong> predicts y from the x in X (with r in Y). <strong>r</strong>, <strong>r²</strong> give the correlation.</li>
+          <li><strong>RAN#</strong> returns a random number; <kbd class="f">f</kbd> RAN# (SEED) sets the seed for a reproducible sequence. <strong>CLΣ</strong> clears the statistics registers and the stack.</li>
+        </ul>
+      </section>
+
+      <!-- ===================== 12C ===================== -->
+      <section id="calc-12c" data-spy>
+        <div class="section-intro"><span class="ic blue"><svg class="icon"><use href="assets/img/icons.svg#loan"/></svg></span><h2>12C Financial</h2></div>
+        <p>The 12C is a financial, programmable calculator inspired by the HP-12C. Swipe down on the keypad to select it. A new 12C starts in <strong>FIX 2</strong>, <strong>End</strong> mode and <strong>M.DY</strong> date format. The display shows <code>12C</code>, plus <code>BEGIN</code> in Begin mode, <code>C</code> when odd periods use compound interest and <code>D.MY</code> in day-month-year format.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Page</th><th>Contents</th></tr></thead>
+          <tbody>
+            <tr><td>1 · 12C Everyday</td><td>Digits with the original <span class="og">g</span> functions: 7 BEG, 8 END, 9 MEM, 4 D.MY, 5 M.DY, 6 x̄w, 1 x̂,r, 2 ŷ,r, 3 n!, 0 x̄, . s, CHS DATE. <span class="of">f</span> + digit selects FIX with that many decimals; <span class="of">f</span> . selects scientific notation. ÷ SET/HELP, × LSTx/x², − PREFIX/RADIX, + STO/RCL, CHS <span class="of">f</span> EEX.</td></tr>
+            <tr><td>2 · 12C Finance</td><td>n (AMORT · 12×), i (INT · 12÷), PV (NPV · CF₀), PMT (RND · CFj), FV (IRR · Nj), yˣ (PRICE · √x), 1/x (YTM · eˣ), %T (SL · LN), Δ% (SOYD · FRAC), % (DB · INTG), EEX (ΔDYS), Σ+ (CLΣ · Σ−), STO (CL REG · CL ALL), RCL (REG), x≷y (CL FIN · x≤y), R↓ (CL PRGM · GTO).</td></tr>
+            <tr><td>3 · Programming</td><td>P/R (CL PRGM), R/S (PSE), SST (BST), MEM, GTO, x≤y, x=0, x≷y and the n, i, PV, PMT, FV, STO, RCL and R↓ keys.</td></tr>
+          </tbody>
+        </table></div>
+        <div class="note"><svg class="icon"><use href="assets/img/icons.svg#info"/></svg><p>The digits are on <strong>12C Everyday</strong> and the financial keys on <strong>12C Finance</strong>. Key a number, swipe to the Finance page and press the financial key — your entry is kept while you swipe.</p></div>
+
+        <h3 id="tvm" data-spy>Time value of money</h3>
+        <p>Key a value and press <kbd>n</kbd>, <kbd>i</kbd>, <kbd>PV</kbd>, <kbd>PMT</kbd> or <kbd>FV</kbd> to <strong>store</strong> it. Press one of these keys directly after another financial key to <strong>calculate</strong> it — exactly as on the original. Use the cash-flow sign convention: money received is positive, money paid out is negative.</p>
+        <ul>
+          <li><strong>i</strong> is the rate per period. <kbd class="g">g</kbd> <kbd>n</kbd> (12×) stores X × 12 in n; <kbd class="g">g</kbd> <kbd>i</kbd> (12÷) stores X ÷ 12 in i.</li>
+          <li><kbd class="g">g</kbd> <kbd class="num">7</kbd> (BEG) and <kbd class="g">g</kbd> <kbd class="num">8</kbd> (END) choose payments at the beginning or end of each period.</li>
+          <li><strong>Odd first period:</strong> a fractional n uses simple interest for the odd period, or compound interest when <code>C</code> is shown. <kbd>STO</kbd> <kbd>EEX</kbd> toggles C.</li>
+          <li><kbd>STO</kbd> or <kbd>RCL</kbd> followed by a financial key stores or recalls it without calculating. <kbd class="f">f</kbd> <kbd>x≷y</kbd> (CL FIN) clears all financial registers.</li>
+        </ul>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#loan"/></svg>Example: monthly payment on a 30-year mortgage</div>
+          <p>$50,000 at 13.25 % per year, 30 years, monthly payments.</p>
+          <div class="seq"><kbd class="num">30</kbd> <kbd class="g">g</kbd> <kbd>n</kbd> (12×) &nbsp; <kbd class="num">13.25</kbd> <kbd class="g">g</kbd> <kbd>i</kbd> (12÷) &nbsp; <kbd class="num">50000</kbd> <kbd>PV</kbd> &nbsp; <kbd>PMT</kbd></div>
+          <div class="result">→ −562.89 per month</div>
+        </div>
+
+        <h3 id="amort" data-spy>Amortization &amp; simple interest</h3>
+        <p><strong>AMORT:</strong> store i, PV and PMT, and 0 in n. Key the number of payments and press <kbd class="f">f</kbd> <kbd>n</kbd> (AMORT). X shows the interest, Y the principal and Z the number of payments; PV becomes the remaining balance and n increases. Amounts are rounded to the display setting, so use <kbd class="f">f</kbd> <kbd>PMT</kbd> (RND) on PMT first if you need the exact rounded payment.</p>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#history"/></svg>Example: first payment of the mortgage above</div>
+          <div class="seq"><kbd class="num">0</kbd> <kbd>n</kbd> &nbsp; <kbd class="num">1</kbd> <kbd class="f">f</kbd> <kbd>n</kbd> (AMORT)</div>
+          <div class="result">→ −552.08 interest · x≷y → −10.81 principal · RCL PV → 49,989.19 balance</div>
+        </div>
+        <p><strong>Simple interest:</strong> store the number of days in n, the annual rate in i and the principal in PV (as a negative amount), then press <kbd class="f">f</kbd> <kbd>i</kbd> (INT). X shows the interest on a 360-day basis and Y the principal, so <kbd>+</kbd> gives the total. <kbd>R↓</kbd> <kbd>x≷y</kbd> shows the 365-day interest.</p>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#percent"/></svg>Example: $450 for 60 days at 7 %</div>
+          <div class="seq"><kbd class="num">60</kbd> <kbd>n</kbd> &nbsp; <kbd class="num">7</kbd> <kbd>i</kbd> &nbsp; <kbd class="num">450</kbd> <kbd>CHS</kbd> <kbd>PV</kbd> &nbsp; <kbd class="f">f</kbd> <kbd>i</kbd> (INT) &nbsp; <kbd>+</kbd></div>
+          <div class="result">→ 5.25 interest · 455.25 total</div>
+        </div>
+
+        <h3 id="cashflow" data-spy>Cash flows, NPV &amp; IRR</h3>
+        <p>Key the initial cash flow and press <kbd class="g">g</kbd> <kbd>PV</kbd> (CF₀). Key each following cash flow and press <kbd class="g">g</kbd> <kbd>PMT</kbd> (CFj). If a cash flow repeats, key the count and press <kbd class="g">g</kbd> <kbd>FV</kbd> (Nj, 1–99). Up to 20 cash flows can follow CF₀.</p>
+        <ul>
+          <li><strong>NPV:</strong> store the discount rate in i and press <kbd class="f">f</kbd> <kbd>PV</kbd>. The result is also stored in PV.</li>
+          <li><strong>IRR:</strong> press <kbd class="f">f</kbd> <kbd>FV</kbd>. The result is also stored in i.</li>
+          <li><kbd>RCL</kbd> <kbd class="g">g</kbd> <kbd>PMT</kbd> reviews cash flows backwards; <kbd>RCL</kbd> <kbd class="g">g</kbd> <kbd>FV</kbd> recalls Nj. The 12C Status panel lists all cash flows.</li>
+        </ul>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#trend"/></svg>Example: internal rate of return</div>
+          <p>Invest $80,000, spend $500 more in year 1, then receive $4,500, $5,500, $4,500 and $130,000.</p>
+          <div class="seq"><kbd class="num">80000</kbd> <kbd>CHS</kbd> <kbd class="g">g</kbd> <kbd>PV</kbd> &nbsp; <kbd class="num">500</kbd> <kbd>CHS</kbd> <kbd class="g">g</kbd> <kbd>PMT</kbd> &nbsp; <kbd class="num">4500</kbd> <kbd class="g">g</kbd> <kbd>PMT</kbd> &nbsp; <kbd class="num">5500</kbd> <kbd class="g">g</kbd> <kbd>PMT</kbd> &nbsp; <kbd class="num">4500</kbd> <kbd class="g">g</kbd> <kbd>PMT</kbd> &nbsp; <kbd class="num">130000</kbd> <kbd class="g">g</kbd> <kbd>PMT</kbd> &nbsp; <kbd class="f">f</kbd> <kbd>FV</kbd> (IRR)</div>
+          <div class="result">→ 13.06 %</div>
+        </div>
+
+        <h3 id="bonds" data-spy>Bonds</h3>
+        <p>Bond calculations use semiannual coupons, actual/actual day counts and a redemption value of 100. Store the yield in i and the annual coupon rate in PMT. Key the settlement date, <kbd>ENTER</kbd>, the maturity date, then press <kbd class="f">f</kbd> <kbd>yˣ</kbd> (PRICE): X shows the price per 100 and Y the accrued interest. For yield to maturity, store the price in PV and press <kbd class="f">f</kbd> <kbd>1/x</kbd> (YTM).</p>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#bond"/></svg>Example: price of a 6¾ % bond yielding 8¼ %</div>
+          <p>Settlement April 28, 2004; maturity June 4, 2018 (M.DY format).</p>
+          <div class="seq"><kbd class="num">8.25</kbd> <kbd>i</kbd> &nbsp; <kbd class="num">6.75</kbd> <kbd>PMT</kbd> &nbsp; <kbd class="num">4.282004</kbd> <kbd>ENTER</kbd> <kbd class="num">6.042018</kbd> <kbd class="f">f</kbd> <kbd>yˣ</kbd> (PRICE) &nbsp; <kbd>+</kbd></div>
+          <div class="result">→ 87.62 price · 90.31 including accrued interest</div>
+        </div>
+
+        <h3 id="depreciation" data-spy>Depreciation</h3>
+        <p>Store the cost in PV, the salvage value in FV, the life in years in n and — for declining balance — the factor in percent in i (200 for double declining balance). Key the year and press <kbd class="f">f</kbd> <kbd>%T</kbd> (SL), <kbd class="f">f</kbd> <kbd>Δ%</kbd> (SOYD) or <kbd class="f">f</kbd> <kbd>%</kbd> (DB). X shows that year's depreciation and Y the remaining depreciable value.</p>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#trend-down"/></svg>Example: double declining balance, year 1</div>
+          <div class="seq"><kbd class="num">10000</kbd> <kbd>PV</kbd> &nbsp; <kbd class="num">500</kbd> <kbd>FV</kbd> &nbsp; <kbd class="num">5</kbd> <kbd>n</kbd> &nbsp; <kbd class="num">200</kbd> <kbd>i</kbd> &nbsp; <kbd class="num">1</kbd> <kbd class="f">f</kbd> <kbd>%</kbd> (DB)</div>
+          <div class="result">→ 4,000.00 depreciation · x≷y → 5,500.00 remaining</div>
+        </div>
+
+        <h3 id="dates" data-spy>Dates</h3>
+        <p>Dates are keyed as <strong>M.DDYYYY</strong>, or <strong>D.MMYYYY</strong> after <kbd class="g">g</kbd> <kbd class="num">4</kbd> (D.MY). <kbd class="g">g</kbd> <kbd class="num">5</kbd> (M.DY) returns to month first. Valid dates range from October 15, 1582 to November 25, 4046.</p>
+        <ul>
+          <li><strong>DATE:</strong> key a date, <kbd>ENTER</kbd>, a number of days (negative for earlier), then <kbd class="g">g</kbd> <kbd>CHS</kbd>. The weekday (1 = Monday … 7 = Sunday) appears at the right.</li>
+          <li><strong>ΔDYS:</strong> key the earlier date, <kbd>ENTER</kbd>, the later date and <kbd class="g">g</kbd> <kbd>EEX</kbd>. X shows actual days and Y days on the 30/360 basis.</li>
+        </ul>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#calendar"/></svg>Example: 120 days after June 14, 1982</div>
+          <div class="seq"><kbd class="f">f</kbd> <kbd class="num">6</kbd> (FIX 6) &nbsp; <kbd class="num">6.141982</kbd> <kbd>ENTER</kbd> <kbd class="num">120</kbd> <kbd class="g">g</kbd> <kbd>CHS</kbd> (DATE)</div>
+          <div class="result">→ 10.121982 &nbsp;2 — Tuesday, October 12, 1982</div>
+        </div>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#calendar"/></svg>Example: days from June 3, 1985 to July 14, 2004</div>
+          <div class="seq"><kbd class="num">6.031985</kbd> <kbd>ENTER</kbd> <kbd class="num">7.142004</kbd> <kbd class="g">g</kbd> <kbd>EEX</kbd> (ΔDYS)</div>
+          <div class="result">→ 6,981 actual days · x≷y → 6,881 days (30/360)</div>
+        </div>
+
+        <h3 id="12c-stats" data-spy>Statistics, percent &amp; memory</h3>
+        <ul>
+          <li><strong>Statistics:</strong> key <em>y</em> <kbd>ENTER</kbd> <em>x</em> <kbd>Σ+</kbd> (<kbd class="g">g</kbd> <kbd>Σ+</kbd> removes a pair). Sums are kept in R1–R6. <kbd class="g">g</kbd> <kbd class="num">0</kbd> (x̄) gives the means, <kbd class="g">g</kbd> <kbd>.</kbd> (s) the standard deviations, <kbd class="g">g</kbd> <kbd class="num">2</kbd> (ŷ,r) and <kbd class="g">g</kbd> <kbd class="num">1</kbd> (x̂,r) estimate y or x with r in Y. For a weighted mean, enter <em>value</em> <kbd>ENTER</kbd> <em>weight</em> <kbd>Σ+</kbd> and press <kbd class="g">g</kbd> <kbd class="num">6</kbd> (x̄w).</li>
+          <li><strong>Percent:</strong> <kbd>%</kbd> gives Y × X / 100, <kbd>Δ%</kbd> the percent change from Y to X, <kbd>%T</kbd> the percent X is of Y. Y is kept, so you can continue with + or −.</li>
+          <li><strong>Memory:</strong> STO/RCL followed by 0–9 or . 0–9 selects R0–R9 or R.0–R.9. Storage arithmetic works on R0–R4. <kbd class="f">f</kbd> <kbd>RCL</kbd> (REG) shows all registers.</li>
+          <li><strong>More functions:</strong> n!, INTG, FRAC, √x, x², eˣ, LN, yˣ, 1/x, RND and LSTx work as on the 12C.</li>
+        </ul>
+      </section>
+
+      <!-- ===================== PROGRAMMING ===================== -->
+      <section id="programming" data-spy>
+        <div class="section-intro"><span class="ic lcd"><svg class="icon"><use href="assets/img/icons.svg#code"/></svg></span><h2>Programming</h2></div>
+        <p>Both calculators are keystroke-programmable, and each keeps its own saved program. Press <kbd>P/R</kbd> on the Programming page to start recording; the display shows <code>PRGM</code>. Keys you press on any page are stored as instructions instead of being executed. Press <kbd>P/R</kbd> again to finish.</p>
+        <ul>
+          <li><strong>MEM</strong> (or tapping the display in PRGM mode) opens the editor. Tap a line or turn the Digital Crown to select it; new instructions are inserted after the selected line. <kbd class="g">g</kbd> <kbd>ENTER</kbd> deletes the selected line.</li>
+          <li><strong>SST</strong> / <strong>BST</strong> step forward and back. <strong>R/S</strong> starts and stops execution; any key stops a running program. <strong>PSE</strong> shows a result for one second.</li>
+          <li>Execution stops when the app leaves the foreground. A saved program is never restarted automatically.</li>
+        </ul>
+
+        <h3>11C programs</h3>
+        <p>Up to <strong>203 instructions</strong> in a memory that is separate from the 20 data registers. Prefixed operations such as <code>STO + . 3</code>, <code>FIX 4</code> or <code>HYP SIN</code> each count as one instruction.</p>
+        <ul>
+          <li><strong>Labels:</strong> LBL opens a chooser and defines A–E or 0–9. Outside USER mode, <kbd class="f">f</kbd> P/R, R/S, SST, MEM and LBL run programs A–E directly. GTO jumps to a label; GSB calls it as a subroutine, and RTN returns. Up to four nested calls are supported.</li>
+          <li><strong>Conditions:</strong> x≤y, x&gt;y, x≠y, x=y and x&lt;0, x&gt;0, x≠0, x=0. A false test skips the next instruction.</li>
+          <li><strong>Loops:</strong> DSE and ISG use I as <code>nnnnn.xxxyy</code> — counter, three-digit limit and two-digit step (00 means 1). ISG skips when the counter exceeds the limit; DSE skips when it is at or below it.</li>
+          <li><strong>Flags:</strong> SF, CF and F? with flags 0 and 1.</li>
+          <li><strong>Indirect:</strong> GTO I and GSB I jump to a label selected by I (10–14 select A–E); a negative I selects an absolute program line.</li>
+          <li><strong>USER mode</strong> (<kbd class="g">g</kbd> <kbd>MEM</kbd> or Settings): as on the original top row, labels A–E swap places with √x, eˣ, 10ˣ, yˣ and 1/x, so <kbd class="f">f</kbd> <kbd>÷</kbd>, <kbd class="f">f</kbd> <kbd class="num">4</kbd>, <kbd class="f">f</kbd> <kbd class="num">5</kbd>, <kbd class="f">f</kbd> <kbd>×</kbd> and <kbd class="f">f</kbd> <kbd class="num">6</kbd> run programs A–E.</li>
+        </ul>
+        <div class="example">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#code"/></svg>Example: a program that squares a number</div>
+          <div class="seq"><kbd>P/R</kbd> &nbsp; <kbd>LBL</kbd> <kbd>A</kbd> &nbsp; <kbd class="g">g</kbd> <kbd>÷</kbd> (x², page 1) &nbsp; <kbd class="f">f</kbd> <kbd>GSB</kbd> (RTN) &nbsp; <kbd>P/R</kbd></div>
+          <p>Now key <kbd class="num">5</kbd> and press <kbd>GSB</kbd> <kbd>A</kbd>:</p>
+          <div class="result">→ 25.00</div>
+        </div>
+
+        <h3>12C programs</h3>
+        <p>The 12C uses the original numbered-line model: up to <strong>99 lines</strong> without labels or subroutines. Each operation — including STO/RCL with a register and a complete number — uses one line.</p>
+        <ul>
+          <li><strong>GTO nn</strong> in PRGM records a jump; GTO 00 stops and returns to line 00. <strong>GTO . nn</strong> moves the editor to line nn without recording. Outside PRGM, GTO nn sets the line where R/S starts.</li>
+          <li><strong>x≤y</strong> and <strong>x=0</strong> skip the next line when the test is false.</li>
+          <li>Financial keys behave as from the keyboard: a stored value followed by another financial key on the next line calculates. D.MY and M.DY act immediately and are not recorded.</li>
+        </ul>
+        <div class="example blue">
+          <div class="ex-title"><svg class="icon"><use href="assets/img/icons.svg#code"/></svg>Example: payment for any loan amount</div>
+          <p>Store n and i (for example 30 <kbd class="g">g</kbd> n, 13.25 <kbd class="g">g</kbd> i), then record:</p>
+          <div class="seq"><kbd>P/R</kbd> &nbsp; <kbd>PV</kbd> &nbsp; <kbd>PMT</kbd> &nbsp; <kbd>GTO</kbd> <kbd class="num">0</kbd><kbd class="num">0</kbd> &nbsp; <kbd>P/R</kbd></div>
+          <p>Key a loan amount such as 50000 and press <kbd>R/S</kbd>. The program stores it in PV, calculates PMT and returns to line 00, ready for the next amount.</p>
+          <div class="result">→ −562.89</div>
+        </div>
+      </section>
+
+      <!-- ===================== SETTINGS ===================== -->
+      <section id="settings" data-spy>
+        <div class="section-intro"><span class="ic green"><svg class="icon"><use href="assets/img/icons.svg#gear"/></svg></span><h2>Settings &amp; clearing</h2></div>
+        <p>Open Settings with <kbd>SET</kbd> on 11C page 2 or <kbd class="f">f</kbd> <kbd>÷</kbd> on 12C Everyday — or long-press the indicators on the display. <em>Change settings</em> opens the editable controls; close a panel with the system close button.</p>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Setting</th><th>11C</th><th>12C</th></tr></thead>
+          <tbody>
+            <tr><td>Display format</td><td><kbd class="f">f</kbd> 7/8/9 → FIX/SCI/ENG + digit</td><td><kbd class="f">f</kbd> 0–9 → FIX; <kbd class="f">f</kbd> . → SCI</td></tr>
+            <tr><td>Angle mode</td><td><kbd class="g">g</kbd> 7/8/9 → DEG/RAD/GRAD</td><td>—</td></tr>
+            <tr><td>Decimal point / comma</td><td>page 2 <kbd class="f">f</kbd> PREFIX (RADIX)</td><td><kbd class="g">g</kbd> <kbd>−</kbd> (RADIX)</td></tr>
+            <tr><td>Payment timing</td><td>—</td><td><kbd class="g">g</kbd> 7 BEG / <kbd class="g">g</kbd> 8 END</td></tr>
+            <tr><td>Date format</td><td>—</td><td><kbd class="g">g</kbd> 4 D.MY / <kbd class="g">g</kbd> 5 M.DY</td></tr>
+            <tr><td>Odd-period interest</td><td>—</td><td><kbd>STO</kbd> <kbd>EEX</kbd> toggles C</td></tr>
+            <tr><td>USER mode / flags</td><td><kbd class="g">g</kbd> MEM (USER); SF/CF 0–1</td><td>—</td></tr>
+            <tr><td>Random seed</td><td><kbd class="f">f</kbd> RAN# (SEED)</td><td>—</td></tr>
+          </tbody>
+        </table></div>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Clear</th><th>11C</th><th>12C</th></tr></thead>
+          <tbody>
+            <tr><td>X</td><td colspan="2"><kbd class="f">f</kbd> <kbd>ENTER</kbd> (CLx)</td></tr>
+            <tr><td>Statistics</td><td>CLΣ (page 3)</td><td><kbd class="f">f</kbd> <kbd>Σ+</kbd> (CLΣ)</td></tr>
+            <tr><td>Financial registers</td><td>—</td><td><kbd class="f">f</kbd> <kbd>x≷y</kbd> (CL FIN)</td></tr>
+            <tr><td>Registers</td><td><kbd class="g">g</kbd> REG (CL REG) *</td><td><kbd class="f">f</kbd> <kbd>STO</kbd> (CL REG) *</td></tr>
+            <tr><td>Program</td><td><kbd class="g">g</kbd> P/R (CL PRGM) *</td><td><kbd class="g">g</kbd> P/R or <kbd class="f">f</kbd> R↓ (CL PRGM) *</td></tr>
+            <tr><td>Everything</td><td><kbd class="g">g</kbd> SET (CL ALL) *</td><td><kbd class="g">g</kbd> <kbd>STO</kbd> (CL ALL) *</td></tr>
+          </tbody>
+        </table></div>
+        <p class="muted">* Asks for confirmation. CL PRGM outside PRGM mode only moves to the start of the program.</p>
+      </section>
+
+      <!-- ===================== ERRORS ===================== -->
+      <section id="errors" data-spy>
+        <div class="section-intro"><span class="ic orange"><svg class="icon"><use href="assets/img/icons.svg#alert"/></svg></span><h2>Error codes</h2></div>
+        <p>When an operation is not possible, the display shows <code>Error n</code>. The next key press dismisses it. Results larger than 9.999999999 × 10⁹⁹ show ±9.999999999 99 without an error; results smaller than 10⁻⁹⁹ become zero.</p>
+        <h3>11C</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Code</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Error 0</td><td>Invalid mathematical operation: division by zero, 1/x of 0, LN or LOG of x ≤ 0, yˣ with y = 0 and x ≤ 0, n! of a negative integer, or another invalid argument.</td></tr>
+            <tr><td>Error 1</td><td>Storage register overflow from STO +, −, × or ÷; the register keeps its previous value.</td></tr>
+            <tr><td>Error 2</td><td>Insufficient or invalid statistics, such as too few samples or no variation for regression.</td></tr>
+            <tr><td>Error 3</td><td>Invalid register address or index. Indirect address 20 selects I itself.</td></tr>
+            <tr><td>Error 4</td><td>Invalid program operation: missing label, line out of range, invalid command in context, empty program, or program memory full (203 instructions).</td></tr>
+            <tr><td>Error 5</td><td>Subroutines nested more than four levels deep.</td></tr>
+            <tr><td>Error 6</td><td>Invalid flag number — only flags 0 and 1 exist.</td></tr>
+          </tbody>
+        </table></div>
+        <h3>12C</h3>
+        <div class="table-wrap"><table>
+          <thead><tr><th>Code</th><th>Meaning</th></tr></thead>
+          <tbody>
+            <tr><td>Error 0</td><td>Invalid mathematical operation: division by zero, √x of a negative number, LN of x ≤ 0, invalid yˣ, n! of a negative or non-integer number, or Δ%/%T with Y = 0.</td></tr>
+            <tr><td>Error 1</td><td>Storage register overflow from STO +, −, × or ÷.</td></tr>
+            <tr><td>Error 2</td><td>Statistics: no data, fewer than two pairs, no variation, zero slope for x̂,r, or Σx = 0 for x̄w.</td></tr>
+            <tr><td>Error 3</td><td>IRR: no rate was found for these cash flows.</td></tr>
+            <tr><td>Error 4</td><td>Memory: more than 99 program lines, GTO to a missing line, or storage arithmetic outside R0–R4.</td></tr>
+            <tr><td>Error 5</td><td>Financial: i ≤ −100 %, no solution for n or i, PMT with n = 0, PV/PMT/FV with the same sign when solving i, invalid AMORT count or depreciation input, or YTM without a positive price.</td></tr>
+            <tr><td>Error 6</td><td>Cash flows: more than 20 after CF₀, n not an integer 0–20 for NPV/IRR, or Nj not an integer 0–99.</td></tr>
+            <tr><td>Error 7</td><td>IRR: the cash flows never change sign, so there is no rate of return.</td></tr>
+            <tr><td>Error 8</td><td>Calendar: invalid date, date out of range, or invalid bond dates.</td></tr>
+          </tbody>
+        </table></div>
+      </section>
+
+      <!-- ===================== DIFFERENCES ===================== -->
+      <section id="differences" data-spy>
+        <div class="section-intro"><span class="ic lcd"><svg class="icon"><use href="assets/img/icons.svg#cpu"/></svg></span><h2>Differences from the originals</h2></div>
+        <p>RPN 112C is an independent app written from scratch in Swift. It is <strong>not a ROM dump or emulator</strong> and contains no HP software. It is inspired by the HP-11C and HP-12C, and aims to feel familiar while making the most of Apple Watch.</p>
+        <ul>
+          <li><strong>Precision:</strong> results are rounded to 10 significant digits; transcendental and financial functions use double-precision arithmetic. Rare edge cases can differ in the last digit.</li>
+          <li><strong>Separate memory:</strong> program memory is separate from the 20 data registers. On the originals, long programs took storage registers; here they never do.</li>
+          <li><strong>Program editor:</strong> shows readable instruction names instead of the original key codes, because the watch keypads are arranged differently.</li>
+          <li><strong>Solvers:</strong> i, IRR and YTM use the app's own root search. The 12C IRR guess entry (RCL g R/S) is not needed — the search starts automatically.</li>
+          <li><strong>Random numbers:</strong> RAN# uses its own reproducible generator, so sequences differ from the HP-11C.</li>
+          <li><strong>Not included:</strong> hardware self-tests, the low-battery indicator and power-loss messages (watchOS manages power).</li>
+          <li><strong>Additions:</strong> some empty legends carry useful extras, such as SET/HELP, REG, LSTx and RADIX on the 12C.</li>
+        </ul>
+        <div class="note warn"><svg class="icon"><use href="assets/img/icons.svg#alert"/></svg><p>Results are provided as is. Please double-check calculations before relying on them for important financial, legal or engineering decisions.</p></div>
+      </section>
+
+      <!-- ===================== FAQ ===================== -->
+      <section id="faq" data-spy>
+        <div class="section-intro"><span class="ic blue"><svg class="icon"><use href="assets/img/icons.svg#question"/></svg></span><h2>Frequently asked questions</h2></div>
+        <div class="faq">
+          <details><summary>Can I use RPN 112C on iPhone, iPad or Mac?</summary><div class="answer"><p>No. RPN 112C is designed exclusively for Apple Watch. You can buy and install it from the App Store on your iPhone, but the calculator itself runs only on the watch.</p></div></details>
+          <details><summary>Which Apple Watch models are supported?</summary><div class="answer"><p>Any Apple Watch that runs watchOS 26.0 or later. The keypads adapt to every screen size, from 40 mm to Apple Watch Ultra.</p></div></details>
+          <details><summary>Do I need my iPhone nearby or an internet connection?</summary><div class="answer"><p>No. The app runs entirely on the watch and works without a network connection.</p></div></details>
+          <details><summary>My result differs by a cent from another calculator. Why?</summary><div class="answer"><p>The display rounds to the current FIX setting while calculations keep full precision. Use PREFIX to see all ten digits of X. AMORT rounds each amount to the display setting, like the original — use <kbd class="f">f</kbd> <kbd>PMT</kbd> (RND) first if you need the exact rounded payment.</p></div></details>
+          <details><summary>How do I switch to a decimal comma?</summary><div class="answer"><p>Use RADIX: <kbd class="f">f</kbd> PREFIX on 11C page 2, or <kbd class="g">g</kbd> <kbd>−</kbd> on 12C Everyday. You can also change it in Settings. Digit grouping changes to match.</p></div></details>
+          <details><summary>Are my numbers and programs saved?</summary><div class="answer"><p>Yes. Stack, registers, financial registers, modes and programs are saved automatically on the watch, separately for the 11C and 12C. Deleting the app removes them.</p></div></details>
+          <details><summary>Why did my program stop?</summary><div class="answer"><p>Programs stop when you press any key, when the app leaves the foreground (for example when the watch screen goes to sleep), on a R/S instruction, or on an error. Restart with <kbd>R/S</kbd>.</p></div></details>
+          <details><summary>Why can't I switch calculators?</summary><div class="answer"><p>Switching is locked while a program is being recorded (PRGM) or is running. Press <kbd>P/R</kbd> to finish recording, or any key to stop the program.</p></div></details>
+          <details><summary>How do I reset everything?</summary><div class="answer"><p>Use CL ALL: <kbd class="g">g</kbd> SET on 11C page 2, or <kbd class="g">g</kbd> <kbd>STO</kbd> on the 12C. You will be asked to confirm. CL ALL only resets the calculator you are using.</p></div></details>
+          <details><summary>Is the app available in other languages?</summary><div class="answer"><p>The interface is in English. Keys use standard mathematical and financial notation.</p></div></details>
+        </div>
+        <div class="note ok" style="margin-top: 30px;"><svg class="icon"><use href="assets/img/icons.svg#question"/></svg><p>Didn't find your answer? Visit <a href="support.html">Support</a> to ask a question or report a problem through GitHub Issues.</p></div>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="./"><img src="assets/img/icon-128.png" alt="" width="34" height="34"><span>RPN 112C<small>for Apple Watch</small></span></a>
+        <p class="footer-about">Scientific and financial RPN calculators for Apple Watch, inspired by the HP-11C and HP-12C.</p>
+      </div>
+      <div>
+        <h4>App</h4>
+        <ul>
+          <li><a href="./#calculators">Calculators</a></li>
+          <li><a href="./#features">Features</a></li>
+          <li><a href="./#gallery">Gallery</a></li>
+          <li><a href="https://apps.apple.com/app/rpn-112c/id6843291913">App Store</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <ul>
+          <li><a href="help.html">User guide</a></li>
+          <li><a href="help.html#faq">FAQ</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="https://github.com/JonasHedberg/RPN112C/issues">GitHub Issues</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="./#disclaimer">HP disclaimer</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>RPN 112C is an independent app and is not affiliated with, endorsed by or sponsored by HP Inc. or Hewlett-Packard. HP, HP-11C and HP-12C are trademarks of their respective owners. The app contains no HP ROM or firmware.</p>
+      <p>Apple, the Apple logo, Apple Watch, watchOS and Digital Crown are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Jonas Hedberg. All rights reserved.</span>
+      <span>Made for Apple Watch</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
